@@ -30,6 +30,7 @@ const body = (text) => new Paragraph({
 
 const children = [];
 let inIndex = false;
+let inRefs = false;
 let table = null;
 
 function flushTable() {
@@ -85,6 +86,7 @@ for (let i = 0; i < lines.length; i++) {
   }
   if (line.startsWith('### ')) {
     inIndex = false;
+    inRefs = /REFERENCIAS/i.test(line);
     children.push(new Paragraph({ heading: HeadingLevel.HEADING_2, children: runs(line.slice(4)) }));
     continue;
   }
@@ -132,6 +134,11 @@ for (let i = 0; i < lines.length; i++) {
       indent: { left: numbered[1].length >= 2 ? 980 : 360, hanging: 360 },
       children: [new TextRun(`${numbered[2]}. `), ...runs(numbered[3])],
     }));
+    continue;
+  }
+  if (inRefs && !line.startsWith('**')) {
+    // Referencias en APA 7: alineadas a la izquierda y con sangría francesa.
+    children.push(new Paragraph({ alignment: AlignmentType.LEFT, spacing: { after: 100, line: 276 }, indent: { left: 567, hanging: 567 }, children: runs(line) }));
     continue;
   }
   children.push(body(line));
