@@ -1,0 +1,164 @@
+# Supuesto práctico (Tema 16) · «Patrocinadores de la lectura: El Viso lee en familia»
+
+> **Enunciado (ECOEM, PRPP07).** Como tutor de un curso de Educación Primaria, en base a una efeméride de su elección, diseñe la celebración de un evento lector donde su curso patrocine la lectura como una herramienta de aprovechamiento del tiempo libre.
+
+---
+
+## TEXTO PARA EL EXAMEN
+
+**SUPUESTO N.º [X]**
+
+**ÍNDICE**
+
+1. Introducción y justificación
+2. Contextualización
+3. Marco teórico y normativo
+4. Propuesta de intervención
+   - 4.1. A nivel de centro: coordinación docente
+   - 4.2. A nivel de aula: situación de aprendizaje «Patrocinadores de la lectura: El Viso lee en familia»
+     - 4.2.1. Concreción curricular
+     - 4.2.2. Metodología
+     - 4.2.3. Secuencia didáctica
+     - 4.2.4. Atención a la diversidad
+     - 4.2.5. Evaluación
+5. Conclusión
+6. Referencias
+
+### 1. INTRODUCCIÓN Y JUSTIFICACIÓN
+
+«El verbo leer no soporta el imperativo», escribió Pennac (1992). Si leer no admite órdenes, ¿cómo conseguir que un niño o una niña elija un libro en su tiempo libre, frente a las pantallas? La pregunta importa, pues PIRLS 2021 situó a España por debajo de la media de la Unión Europea en comprensión lectora.
+
+Como sostiene Yubero (2025), la literatura infantil educa también fuera del aula, en contextos tan diversos como la familia o la biblioteca, por lo que el hábito lector debe acompañarse más allá de la escuela. Así lo respalda la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), que recoge entre los objetivos de la etapa desarrollar hábitos de lectura (artículo 17.e).
+
+El presente supuesto se dirige al alumnado de quinto de Educación Primaria, desde Lengua Castellana y Literatura, en conexión con Educación Artística. A través de la propuesta «Patrocinadores de la lectura: El Viso lee en familia», a lo largo de doce sesiones, el curso celebrará el 15 de mayo, Día Internacional de las Familias, con una feria lectora en la que patrocinará la lectura en familia como herramienta de aprovechamiento del tiempo libre, a las puertas del verano.
+
+A tal fin, tras contextualizar la propuesta y fundamentarla en la normativa vigente y en autores actuales, se desarrolla la intervención a nivel de centro y de aula.
+
+### 2. CONTEXTUALIZACIÓN
+
+Toda propuesta parte de la realidad en la que se aplica, por lo que conviene situarla en su contexto.
+
+**Entorno.** El centro se ubica en El Viso del Alcor (Sevilla), con familias de nivel socioeconómico medio e implicadas a través de la AMPA, que en la reunión de inicio de curso reconocieron que el tiempo libre del alumnado se va casi por completo en pantallas, también los fines de semana en familia. El municipio cuenta con una biblioteca municipal, aliada de la propuesta.
+
+**Centro.** Es un CEIP de dos líneas cuyo Proyecto Educativo recoge, entre sus líneas generales de actuación pedagógica y de concreción curricular, la de «desarrollar el hábito lector diario y mejorar la capacidad comunicativa», que el supuesto lleva al tiempo libre, y, entre sus objetivos generales de mejora del rendimiento escolar y de la calidad educativa, surgidos de la memoria de autoevaluación, el de «reducir las carencias en la expresión lectora a través de un plan lector», al que contribuyen los cuentacuentos de la feria. Participa en el programa Bibliotecas Escolares y en el programa Comunica, con radio escolar.
+
+**Alumnado.** El grupo de quinto lo forman 20 estudiantes que, según Papalia y Martorell (2021), se encuentran en la etapa de las operaciones concretas y empiezan a acercarse a la abstracción. Según la evaluación inicial y un cuestionario de hábitos lectores, lee con agrado en clase y casi nadie lo hace en su tiempo libre, y su lectura en voz alta resulta poco expresiva. Según su informe de evaluación psicopedagógica, presentan necesidades específicas de apoyo educativo (en adelante, NEAE) Mario, con dificultades de aprendizaje por dislexia, que destaca por su expresividad oral, y Lucía, con necesidades educativas especiales por trastorno por déficit de atención e hiperactividad (en adelante, TDAH), muy creativa. Su respuesta educativa se concreta en el apartado 4.2.4.
+
+### 3. MARCO TEÓRICO Y NORMATIVO
+
+**Marco teórico.** Jover (2025) sostiene que formar lectores exige un plan lector con estrategias compartidas por todo el centro, de modo que un evento como la feria no es una actividad aislada, sino una pieza de ese plan. Por su parte, Centelles (2020) propone itinerarios lectores que avanzan de la lectura modelada a la compartida, la guiada y la independiente, una progresión que aquí culmina en la lectura elegida para el tiempo libre y compartida en familia.
+
+**Marco normativo.** El Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, recoge en su anexo I, dentro del Perfil de salida, el descriptor CCL4, según el cual el alumnado «lee obras diversas adecuadas a su progreso madurativo, seleccionando aquellas que mejor se ajustan a sus gustos e intereses». En Andalucía, el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), fija como objetivo propio conocer y respetar el patrimonio cultural de Andalucía (artículo 5.o), del que forman parte los cuentos populares que recogió el alcalareño Antonio Rodríguez Almodóvar, y, en su artículo 7.3, garantiza un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Educación Artística y al que se vinculan de forma transversal Conocimiento del Medio, al comparar el tiempo libre de los abuelos con el actual, y Matemáticas, al representar en una gráfica cómo emplea el grupo su tiempo libre. De forma específica, las Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria, piden programas de lectura en los que se impliquen las familias para «favorecer el desarrollo de lectores competentes tanto dentro como fuera del contexto escolar» (instrucción décima). Por último, las Instrucciones de 10 de septiembre de 2025, de la Dirección General de Innovación y Formación del Profesorado, sobre la organización y funcionamiento de las bibliotecas escolares, conciben la biblioteca como centro de recursos para la lectura, por lo que será el escenario de la feria.
+
+### 4. PROPUESTA DE INTERVENCIÓN
+
+#### 4.1. A NIVEL DE CENTRO: COORDINACIÓN DOCENTE
+
+A nivel de centro, el Decreto 483/2026, de 31 de agosto, por el que se adoptan medidas para la mejora del funcionamiento del sistema educativo y de la gestión de la actividad docente en la enseñanza no universitaria en Andalucía, que modifica al Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las escuelas infantiles de segundo grado, de los colegios de educación primaria, de los colegios de educación infantil y primaria, y de los centros públicos específicos de educación especial (en adelante, Decreto 483/2026 que modifica al 328/2010), sitúa en el Proyecto Educativo los objetivos generales de mejora del rendimiento escolar y de la calidad educativa, las líneas generales de actuación pedagógica y la concreción curricular, y los criterios pedagógicos del centro (artículo 21.3, letras a, b y c). Así, el Equipo Técnico de Coordinación Pedagógica (en adelante, ETCP) acordó celebrar el Día Internacional de las Familias en todo el centro con «El Viso lee en familia», y el equipo de ciclo concreta para quinto la feria lectora, el calendario y una rúbrica común de lectura expresiva.
+
+Antes de empezar, la tutoría se reúne con la orientadora del Equipo de Orientación Educativa (en adelante, EOE) y con el profesorado de Pedagogía Terapéutica (en adelante, PT) y de Audición y Lenguaje (en adelante, AL) para ajustar las medidas de Mario y Lucía. Conforme a los criterios pedagógicos del Proyecto Educativo, que priorizan el apoyo dentro del aula como medida organizativa de atención a la diversidad, la PT entrará en clase en las sesiones de lectura expresiva.
+
+La persona responsable de la biblioteca escolar cede el espacio para la feria, y la coordinación de Comunica abre la radio escolar a las cuñas del curso. Con el entorno, la biblioteca municipal lanza el reto, recibe la visita del grupo y presta los lotes de las mochilas viajeras. Las familias son informadas por iPasen, autorizan la salida y participan en la feria. Las conclusiones se trasladarán a la memoria de autoevaluación.
+
+#### 4.2. A NIVEL DE AULA: SITUACIÓN DE APRENDIZAJE «PATROCINADORES DE LA LECTURA: EL VISO LEE EN FAMILIA»
+
+A nivel de aula, la propuesta se concreta en la situación de aprendizaje «Patrocinadores de la lectura: El Viso lee en familia», dirigida al grupo de quinto y planteada desde Lengua Castellana y Literatura, en conexión con Educación Artística. Se desarrolla durante el tercer trimestre, a lo largo de doce sesiones distribuidas en cuatro semanas, hasta el 15 de mayo, Día Internacional de las Familias, que el centro celebra el viernes 14, al caer en sábado. Parte del reto de ganar a las pantallas el tiempo libre en familia y culmina en una feria lectora, patrocinada por el curso, para todo el centro y las familias, en coherencia con el Objetivo de Desarrollo Sostenible (ODS) 4, Educación de calidad.
+
+#### 4.2.1. CONCRECIÓN CURRICULAR
+
+La situación de aprendizaje contribuye a los objetivos de etapa e) y o), recogidos en el artículo 5 del Decreto 101/2023. Conforme al anexo II de la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía, se regulan determinados aspectos de la atención a la diversidad y a las diferencias individuales, se establece la ordenación de la evaluación del proceso de aprendizaje del alumnado y se determina el proceso de tránsito entre las diferentes etapas educativas (en adelante, Orden de 30 de mayo de 2023), se centra, en Lengua Castellana y Literatura, en la competencia específica 7, leer de manera autónoma para disfrutar de la lectura y de su dimensión social, que se valorará mediante los criterios 7.1.a, «leer de manera autónoma textos de diversos autores y autoras ajustados a sus gustos e intereses», y 7.2.a, compartir la experiencia de lectura en comunidades lectoras del ámbito escolar o local; y en la competencia específica 8, con el criterio 8.1.a, escuchar y leer textos literarios relacionándolos en función de sus temas. Moviliza saberes del bloque de educación literaria, en el que se trabajan la identidad lectora, la literatura popular andaluza, la lectura expresiva y la biblioteca como escenario de comunidades lectoras. Estas competencias se vinculan con los descriptores operativos CCL4 y CCEC1, que contribuyen a las competencias en comunicación lingüística y en conciencia y expresión culturales. Asimismo, desde Educación Artística se desarrolla la competencia específica 3, con el criterio 3.1.a, producir obras propias con la imagen y los medios digitales.
+
+#### 4.2.2. METODOLOGÍA
+
+La propuesta responde a los principios pedagógicos del artículo 6 del Decreto 101/2023, en especial la lectura como factor fundamental para el desarrollo de las competencias (letra a), con los treinta minutos diarios dedicados a elegir y disfrutar libros; el patrimonio cultural de Andalucía y su literatura (letra g), con los cuentos populares andaluces; y la integración de las tecnologías de la información y la comunicación (letra c), con los carteles digitales y las cuñas de radio. Conforme a su artículo 7.2, la metodología es activa, motivadora y participativa, parte de los intereses del alumnado y combina el trabajo individual (cada estudiante elige su libro y escribe su receta lectora), el cooperativo (cada equipo prepara una mochila viajera) y el aprendizaje entre iguales (las lecturas en pareja para preparar los cuentacuentos).
+
+La metodología principal es el aprendizaje-servicio, que integra en un mismo proyecto el aprendizaje curricular y un servicio a la comunidad (Batlle, 2020). Aquí, el servicio es patrocinar la lectura en el tiempo libre de las familias, y la entidad aliada, la biblioteca municipal. Se trabaja en equipos heterogéneos de cuatro, formados a partir del sociograma, con roles rotativos y técnicas cooperativas como el 1-2-4, el folio giratorio y la lectura compartida (Alonso et al., 2024).
+
+Por último, de acuerdo con las orientaciones del anexo II de la Orden de 30 de mayo de 2023, en Lengua Castellana y Literatura se apuesta por la lectura literaria compartida y por situaciones comunicativas reales, como recomendar libros a las familias; en Conocimiento del Medio, la realidad diferencial de Andalucía se sitúa en un primer plano, con sus cuentos populares; y en Matemáticas se aprovecha su marcado carácter instrumental, con el manejo de datos reales sobre el tiempo libre.
+
+#### 4.2.3. SECUENCIA DIDÁCTICA
+
+La secuencia se desarrolla en doce sesiones a partir del reto de ganar a las pantallas el tiempo libre en familia, culmina en la feria lectora del Día Internacional de las Familias y se organiza en cinco fases.
+
+**Motivación y activación (sesiones 1 y 2).** «El verbo leer»: la tutoría presenta la frase de Pennac y el grupo comenta qué libros recuerda haber disfrutado, en un inventario de lecturas que activa lo que ya sabe (DUA, pauta 3.1). Después, cada estudiante responde a un cuestionario anónimo sobre cómo emplea su tiempo libre y, con los datos, la clase elabora una gráfica que revela cuánto ocupan las pantallas. Una carta de la biblioteca municipal plantea entonces el reto: busca patrocinadores de la lectura en familia. El cuestionario sirve como evaluación inicial y se repetirá tras el verano.
+
+**Exploración (sesiones 3 a 5).** «Socios de la biblioteca»: en la actividad complementaria del mismo nombre, el grupo visita la biblioteca municipal, donde la bibliotecaria presenta sus servicios, cada estudiante saca su carné y escoge un libro para su tiempo libre (criterio 7.1.a de Lengua) y cada equipo recibe en préstamo un lote para su mochila viajera. Así, la salida aporta lo que el aula no tiene: los libros que viajarán a las casas y un lugar al que volver fuera del horario escolar. En casa, con la actividad «Cuéntame un cuento», cada estudiante pide a un abuelo o una abuela el cuento que le contaban de pequeño y le pregunta a qué dedicaba su tiempo libre. En los treinta minutos diarios de lectura, los equipos leen *Cuentos al amor de la lumbre*, de Rodríguez Almodóvar, y comparan sus versiones con las de los abuelos (criterio 8.1.a de Lengua).
+
+**Estructuración (sesiones 6 a 8).** «Recetas lectoras»: cada estudiante redacta la recomendación de su libro como una receta (ingredientes, para quién y el mejor momento del tiempo libre para leerlo en familia) y la revisa en pareja, con una plantilla en tres niveles de ayuda y más tiempo para quien lo necesita (DUA, pauta 8.2). Al mismo tiempo, cada equipo prepara un cuentacuentos con uno de los cuentos populares mediante lecturas repetidas. La PT apoya dentro del aula en estas sesiones.
+
+**Aplicación (sesiones 9 a 11).** «Nuestra marca»: el curso diseña en Canva su marca patrocinadora, con logotipo y eslogan (criterio 3.1.a de Educación Artística), y graba cuñas para la radio escolar. Con un folio giratorio, cada equipo completa su mochila viajera con los libros del lote, sus recetas lectoras y un diario en el que cada familia anotará qué ha leído. Lucía coordina el montaje de la feria, un rol activo que aprovecha su creatividad, y Mario pone voz a las cuñas de radio.
+
+**Conclusión y difusión (sesión 12).** «El Viso lee en familia»: el viernes 14 de mayo, los dos grupos de quinto abren la feria en la biblioteca escolar a todo el centro y a las familias, con los cuentacuentos del alumnado y de algunos abuelos, y las mochilas viajeras emprenden su recorrido por las casas cada fin de semana, junto con un plan lector para el verano (criterio 7.2.a de Lengua). El grupo reflexiona con la rutina «Antes pensaba… ahora pienso» (DUA, pauta 7.2: un reto real y con público).
+
+En conjunto, la secuencia recorre el contexto primario o familiar, con los cuentos de los abuelos, las mochilas viajeras y el plan lector de verano; el secundario o escolar, en el aula, la biblioteca escolar y la radio; y el terciario, institucional y social, con la biblioteca municipal. Alterna el trabajo individual, por parejas, en pequeño grupo y en gran grupo, en escenarios como el aula, el hogar, la biblioteca escolar y la biblioteca municipal, y avanza en los procesos cognitivos de la taxonomía de Bloom, de recordar en la activación a crear en la marca y las recetas, con la valoración de lo leído como eje. Emplea recursos variados, como los lotes de la biblioteca, la gráfica del tiempo libre, Canva y la radio escolar, y técnicas cooperativas como el 1-2-4, el folio giratorio y la lectura compartida, y la visita a la biblioteca municipal es su actividad complementaria, en la que confluyen el tiempo libre, las familias y la literatura popular andaluza.
+
+#### 4.2.4. ATENCIÓN A LA DIVERSIDAD
+
+La LOMLOE, en su artículo 71.2, obliga a asegurar los recursos para que el alumnado que requiere una atención diferente alcance el máximo desarrollo de sus capacidades, y en su artículo 4.3 dispone que las medidas se rijan por los principios del Diseño Universal para el Aprendizaje (en adelante, DUA). Siguiendo su versión 3.0 (CAST, 2024), todo el grupo cuenta con las mismas opciones, ya presentes en la secuencia: activar los conocimientos previos, con el principio de representación y la pauta 3.1, «conectar el conocimiento previo con el nuevo aprendizaje»; partir de un reto real, con el principio de compromiso y la pauta 7.2, «optimizar la relevancia, el valor y la autenticidad»; y ofrecer más apoyo, más tiempo y actividades multinivel, con la pauta 8.2, «optimizar el desafío y el apoyo».
+
+Además, para cada estudiante con NEAE se concreta un ejemplo. Para Mario, conforme al principio de representación y a la pauta 2.2, «respaldar decodificación de textos, notaciones matemáticas y símbolos», el libro que elige y el cuento de su equipo se escuchan antes en audio o con el Lector inmersivo. Para Lucía, conforme al principio de acción y expresión y a la pauta 6.3, «organizar la información y los recursos», el montaje de la feria se presenta en una agenda visual de pasos numerados, con un temporizador.
+
+En cuanto a las medidas, el capítulo IV de la Orden de 30 de mayo de 2023 distingue medidas generales, programas y medidas específicas. Se aplican medidas generales del artículo 27, como el apoyo de un segundo docente en el aula, la tutoría entre iguales y los agrupamientos heterogéneos, y un programa de refuerzo del aprendizaje de Lengua Castellana y Literatura (artículo 29) para el alumnado con dificultades en la lectura expresiva. Asimismo, las medidas específicas del artículo 33, recogidas en el informe de evaluación psicopedagógica, se concretan en el apoyo dentro del aula del profesorado de PT y de AL y en programas específicos, de conciencia fonológica y lectura para Mario y de atención y autocontrol para Lucía, cuyo seguimiento se acuerda con el EOE.
+
+#### 4.2.5. EVALUACIÓN
+
+*[Pendiente: se desarrollará más adelante.]*
+
+### 5. CONCLUSIÓN
+
+*[Pendiente: se desarrollará más adelante.]*
+
+### 6. REFERENCIAS
+
+**Referencias bibliográficas**
+
+Alonso, A., Mociño, I., Riobóo, B. y Zabalza, M. A. (Coords.). (2024). *El desafío del aprendizaje cooperativo en la Universidad*. Narcea.
+
+Batlle, R. (2020). *Aprendizaje-servicio: Compromiso social en acción*. Santillana.
+
+CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
+
+Centelles, J. (2020). *El abrazo de la literatura: Itinerarios lectores para infantil y primaria*. Graó.
+
+Jover, P. (2025). *Aprender a formar lectores: Estrategias para la elaboración de un plan lector*. Ediciones SM.
+
+Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
+
+Pennac, D. (1993). *Como una novela* (J. Jordá, Trad.). Anagrama. (Obra original publicada en 1992).
+
+Yubero, S. (2025). *Literatura infantil y educación: Aprender leyendo en contextos diversos*. Narcea.
+
+**Referencias normativas**
+
+Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE núm. 106), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (BOE núm. 340).
+
+Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria (BOE núm. 52).
+
+Decreto 328/2010, de 13 de julio (BOJA núm. 139), modificado por el Decreto 483/2026, de 31 de agosto (BOJA núm. 168).
+
+Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (BOJA núm. 90).
+
+Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de agosto de 2026 (BOJA núm. 168).
+
+Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria.
+
+Instrucciones de 10 de septiembre de 2025, de la Dirección General de Innovación y Formación del Profesorado, sobre la organización y funcionamiento de las bibliotecas escolares.
+
+---
+
+## BORRADOR (lo que no se escribe en el examen)
+
+- **Tipo** (Libreta mágica): T2a (hábito lector), con T5b (evento de centro ligado a una efeméride).
+- **Nueva temática:** fuera la Generación del 27 (y con ella la cita de Lorca). Ahora el eje es la lectura en familia como forma de aprovechar el tiempo libre, a las puertas del verano.
+- **Efeméride:** 15 de mayo, Día Internacional de las Familias, que está en la instrucción de efemérides 2026-2027 que recoge la Libreta. En 2027 cae en sábado, por eso la feria es el viernes 14.
+- **Elementos nuevos:**
+  - cita de Pennac en la introducción («El verbo leer no soporta el imperativo»), con pregunta retórica y PIRLS sin cifras;
+  - «Cuéntame un cuento»: el alumnado pregunta a sus abuelos qué cuento les contaban y a qué dedicaban su tiempo libre (familias y Conocimiento del Medio);
+  - *Cuentos al amor de la lumbre*, de Antonio Rodríguez Almodóvar, nacido en Alcalá de Guadaíra, como cultura andaluza;
+  - mochilas viajeras que la biblioteca municipal llena con sus lotes (la aportación real de la actividad complementaria);
+  - cuentacuentos en la feria y plan lector de verano.
+- **Se mantiene lo aprendido de los temas 6 y 18:** un autor en la introducción (Yubero, 2025), Papalia y Martorell en el contexto, Mario y Lucía, áreas transversales, bloques sin códigos, orientaciones por área, DUA en la secuencia, párrafo final, 4.2.4 y referencias.
+- **Comprobar:**
+  - la cita de Pennac en la edición de Anagrama (traducción de Joaquín Jordá);
+  - que la biblioteca municipal presta lotes a los centros: si no, las mochilas se llenan con libros de la biblioteca escolar;
+  - la paráfrasis de Yubero y la de Jover salen del título y del tema de cada libro: ajústalas a tu temario.
