@@ -46,9 +46,9 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Sánchez et al. (2020) conciben las tecnologías de la información y la comunicación (en adelante, TIC) como un medio formativo, no como un fin, de modo que la IA no será un oráculo, sino una fuente que el alumnado interroga, compara y verifica. Por su parte, Torrego y Monge (2018) entienden el aprendizaje cooperativo como una estrategia de inclusión, cuyos roles rotativos harán que ellas también manejen los dispositivos y ellos también escriban.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde entrevistar a la IA moviliza saberes de Lengua y de Conocimiento del Medio. Además, como señala Elizondo (2026), esta planificación se completa con el Diseño Universal para el Aprendizaje, que anticipa las barreras y diversifica las rutas de aprendizaje. Así, los roles rotativos harán que ellas también manejen los dispositivos y ellos también escriban.
 
-**Marco normativo.** El currículo se regula, en el ámbito estatal, en la LOE y en el Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. En Andalucía lo concreta el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023). El artículo 2 del Real Decreto 157/2022 define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». El artículo 7.3 del Decreto 101/2023 garantiza un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Conocimiento del Medio, con Matemáticas y Educación Artística como áreas transversales, en la gráfica de la IA y el apoyo visual del pódcast; y su artículo 5 fija como objetivo «conocer y respetar el patrimonio cultural de Andalucía» (letra o), que cobra vida con las recoveras. Por último, la Orden de 29 de marzo de 2021, por la que se establecen los marcos de la Competencia Digital en el sistema educativo no universitario de la Comunidad Autónoma de Andalucía, distingue la competencia digital del centro, del profesorado y del alumnado y las familias (artículos 3 a 5).
+**Marco normativo.** El currículo se regula, en el ámbito estatal, en la LOE y en el Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. En Andalucía lo concreta el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023). El artículo 2 del Real Decreto 157/2022 define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». El artículo 7.3 del Decreto 101/2023 garantiza un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Conocimiento del Medio, con Matemáticas y Educación Artística como áreas transversales, en la gráfica y el pódcast; y su artículo 5 fija como objetivo «conocer y respetar el patrimonio cultural de Andalucía» (letra o), que cobra vida con las recoveras. Por último, la Orden de 29 de marzo de 2021, por la que se establecen los marcos de la Competencia Digital en el sistema educativo no universitario de la Comunidad Autónoma de Andalucía, distingue la competencia digital del centro, del profesorado y del alumnado y las familias (artículos 3 a 5).
 
 ### 4. PROPUESTA DE INTERVENCIÓN
 
@@ -56,7 +56,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 A nivel de centro, el Decreto 483/2026, de 31 de agosto, por el que se adoptan medidas para la mejora del funcionamiento del sistema educativo y de la gestión de la actividad docente en la enseñanza no universitaria en Andalucía, que modifica al Decreto 328/2010, de 13 de julio, por el que se aprueba el Reglamento Orgánico de las escuelas infantiles de segundo grado, de los colegios de educación primaria, de los colegios de educación infantil y primaria, y de los centros públicos específicos de educación especial (en adelante, Decreto 483/2026 que modifica al 328/2010), sitúa en el Proyecto Educativo los objetivos generales de mejora del rendimiento escolar y de la calidad educativa, las líneas generales de actuación pedagógica y la concreción curricular, y los criterios pedagógicos del centro (artículo 21.3, letras a, b y c). Conforme a ellos, el Equipo Técnico de Coordinación Pedagógica (en adelante, ETCP) acordó trabajar «Mujeres que hicieron historia» en torno al 8 de marzo, y el equipo de ciclo concreta el producto final, el reparto de las sesiones, los roles cooperativos y una rúbrica de un solo punto.
 
-Antes de empezar, la tutoría se reúne con la orientadora del Equipo de Orientación Educativa (en adelante, EOE) y con el profesorado de Pedagogía Terapéutica (en adelante, PT) y de Audición y Lenguaje (en adelante, AL) para ajustar las medidas de Mario y Lucía, como el Lector inmersivo de él y la agenda visual de ella. Por ejemplo, conforme a los criterios pedagógicos del Proyecto Educativo, que priorizan el apoyo dentro del aula como medida organizativa de atención a la diversidad, la PT entrará en clase en las sesiones de escritura, y los equipos se formarán de manera heterogénea a partir del sociograma.
+Antes, la tutoría se reúne con la orientadora del Equipo de Orientación Educativa (en adelante, EOE) y con el profesorado de Pedagogía Terapéutica (en adelante, PT) y de Audición y Lenguaje (en adelante, AL) para ajustar las medidas de Mario y Lucía, como el Lector inmersivo de él y la agenda visual de ella. Conforme a los criterios pedagógicos del Proyecto Educativo, que priorizan el apoyo dentro del aula como medida organizativa de atención a la diversidad, la PT entrará en clase en las sesiones de escritura, y los equipos se formarán de manera heterogénea a partir del sociograma.
 
 La coordinación del Plan de Actuación Digital configura las herramientas de IA en la cuenta docente, sin datos del alumnado, y la coordinación de coeducación aporta un banco de mujeres andaluzas. Como la colaboración con las familias exige comunicación bidireccional y participación real, no solo información, estas, además de recibir los avisos por iPasen y autorizar la difusión del pódcast, reciben pautas para acompañar el uso de la IA en casa y asisten a su estreno. Las conclusiones se trasladarán a la memoria de autoevaluación.
 
@@ -70,7 +70,7 @@ La situación de aprendizaje contribuye a los objetivos de etapa d) e i), recogi
 
 #### 4.2.2. METODOLOGÍA
 
-La propuesta responde a los principios pedagógicos del artículo 6 del Decreto 101/2023, en especial la integración de las TIC desde todas las áreas (letra c), con la IA, y el patrimonio cultural y la historia de Andalucía (letra g), con las recoveras. Conforme a su artículo 7.2, la metodología es activa, motivadora y participativa, parte de los intereses del alumnado y combina el trabajo individual (cada estudiante redacta sus preguntas), el cooperativo (el episodio de cada equipo) y el aprendizaje entre iguales (quien verifica enseña a su equipo lo aprendido).
+La propuesta responde a los principios pedagógicos del artículo 6 del Decreto 101/2023, en especial la integración de las tecnologías de la información y la comunicación desde todas las áreas (letra c), con la IA, y el patrimonio cultural y la historia de Andalucía (letra g), con las recoveras. Conforme a su artículo 7.2, la metodología es activa, motivadora y participativa, parte de los intereses del alumnado y combina el trabajo individual (cada estudiante redacta sus preguntas), el cooperativo (el episodio de cada equipo) y el aprendizaje entre iguales (quien verifica enseña a su equipo lo aprendido).
 
 La metodología principal es el aprendizaje cooperativo, en equipos heterogéneos de cuatro formados a partir del sociograma, con roles rotativos de entrevista, verificación, guion y locución. Se apoya en técnicas cooperativas (Alonso et al., 2024) como el folio giratorio, en el que cada miembro escribe una pregunta y pasa el folio al siguiente, y el grupo de expertos, en el que quienes verifican en cada equipo se reúnen para contrastar los datos y después lo enseñan al suyo, además del 1-2-4 y los lápices al centro. Como explican Basilotta y García (2023), las metodologías activas se potencian con las tecnologías digitales, como varias IA o Canva.
 
@@ -118,13 +118,13 @@ Basilotta, V. y García, A. (2023). *Metodologías activas aplicando tecnología
 
 CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
 
+Elizondo, C. (2026). *Neuropedagogía y DUA 3.0*. Octaedro.
+
 Gómez, I. M. (2026). *Inteligencia artificial y profesorado: Cuestionar, comprender e integrar la IA en el aprendizaje*. Narcea.
 
+Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
+
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
-
-Sánchez, E., Colomo, E. y Ruiz, J. (Coords.). (2020). *Tecnologías de la información y la comunicación en contextos educativos*. Síntesis.
-
-Torrego, J. C. y Monge, C. (Coords.). (2018). *Inclusión educativa y aprendizaje cooperativo*. Síntesis.
 
 UNESCO. (2024). *Challenging systematic prejudices: An investigation into bias against women and girls in large language models*. UNESCO.
 
@@ -146,6 +146,7 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
 
 ## BORRADOR (lo que no se escribe en el examen)
 
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), y uno del bloque general, Elizondo (2026), los dos de tu Tema 2. Salen del marco Sánchez et al. (2020) y Torrego y Monge (2018), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Cambios de esta versión:**
   - dos NEAE con nombre (Mario, dislexia, y Lucía, TDAH) en lugar del alumno tímido y la alumna escayolada;
   - frase de entrada y autor en el contexto (Papalia y Martorell, 2021, de tu programación);

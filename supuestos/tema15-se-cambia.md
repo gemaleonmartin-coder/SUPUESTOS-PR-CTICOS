@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Amorós (2021) recuerda que todo texto nace en una situación comunicativa, con un emisor, un receptor y una intención, y cumple funciones del lenguaje que los textos cotidianos muestran con nitidez: la etiqueta informa, el anuncio persuade y la invitación establece contacto. Por su parte, Dolz et al. (2013) proponen secuencias didácticas centradas en un género textual, en las que una producción inicial revela las dificultades del alumnado, unos talleres las trabajan y una producción final muestra el progreso.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde organizar un mercadillo del trueque moviliza saberes de lectura, escritura y oralidad. Por su parte, Fabregat et al. (2023) conciben el lenguaje como herramienta de pensamiento y de construcción del conocimiento: antes de escribir, el alumnado analiza quién emite cada texto, a quién y para qué; la etiqueta informa, el anuncio persuade y la invitación establece contacto.
 
 **Marco normativo.** El artículo 2 del Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». En Andalucía, el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), garantiza en su artículo 7.3 un enfoque interdisciplinar, integrador y holístico, con Conocimiento del Medio, Matemáticas y Educación Artística como áreas transversales, en la reutilización, los vales del trueque y los carteles; y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023), fija en su anexo II como finalidad del área que el alumnado desarrolle estrategias para hablar, escuchar, leer y escribir de forma integrada, con el fin último de formar personas capaces de comunicarse de manera eficaz y ética. Por último, las Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria, conciben la lectura como fenómeno transversal a toda área, pues el alumnado pasa de aprender a leer a aprender leyendo.
 
@@ -114,13 +114,15 @@ En cuanto a las medidas, el capítulo IV de la Orden de 30 de mayo de 2023 disti
 
 Alonso, A., Mociño, I., Riobóo, B. y Zabalza, M. A. (Coords.). (2024). *El desafío del aprendizaje cooperativo en la Universidad*. Narcea.
 
-Amorós, C. (2021). *Didáctica de la lingüística general: Temario y propuesta pedagógica*. Octaedro.
-
 CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
 
 Cassany, D., Luna, M. y Sanz, G. (2019). *Enseñar lengua*. Graó.
 
 Dolz, J., Gagnon, R., Sánchez, V. y Mosquera, S. (2013). *Producción escrita y dificultades de aprendizaje*. Graó.
+
+Fabregat, S., Sánchez, C. y Jódar, R. (Coords.). (2023). *Didáctica de la lengua y la literatura: Diez temas actuales*. Graó.
+
+Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
 
@@ -142,6 +144,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 
 ## BORRADOR (lo que no se escribe en el examen)
 
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque de lengua, Fabregat et al. (2023), de tus Temas 14 y 17. Cassany et al. (2019) sigue en la introducción. Salen del marco Amorós (2021); Dolz et al. (2013) se queda en la metodología, con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Tipo** (Libreta mágica): T2b (lengua funcional y textos), con T1b (sostenibilidad) y T5b (efeméride de centro), por eso hay 4.1.
 - **Cómo responde al enunciado:**
   - funcional: cada texto tiene un uso real en el mercadillo (anunciar, informar, regular, invitar, pregonar);
@@ -154,8 +157,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 - **Apertura alternativa, válida para cualquier supuesto (Tema 3):** «Ningún aprendizaje significativo puede ocurrir sin una relación significativa», escribió James P. Comer. Como sostiene este psiquiatra infantil, la relación entre docente y estudiante es la base del aprendizaje, y se extiende a las familias, pues la colaboración con ellas exige comunicación bidireccional y participación real, no solo información. ¿Y qué relación más significativa que la que nace al intercambiar? Esta relevancia se refleja en la normativa, pues la LOE recoge en su artículo 91.1, como función del profesorado, «la tutoría de los alumnos, la dirección y la orientación de su aprendizaje y el apoyo en su proceso educativo, en colaboración con las familias». Si la usas, sustituye a la frase y a su comentario, y el artículo 91.1 puede ir en lugar del párrafo de la LOE; el autor y el resto de la introducción no cambian.
 - **Marco normativo:** el mismo que en el Tema 14, con frases de tu Tema 14 (competencias clave, finalidad del área e Instrucciones de lectura) y el artículo 7.3 del Decreto 101/2023. Quito la definición de la competencia en comunicación lingüística del anexo I y la frase de la instrucción tercera, que no estaban en tu tema.
 - **Concreción curricular:** una competencia principal (competencia específica 5, criterio 5.1.a, bloque de comunicación y descriptor CCL1 explicado con tus palabras del Tema 17) y otra resumida de la misma área (competencia específica 4). Es la misma competencia principal que en el Tema 2.
-- **Autores:** Amorós (2021) y Dolz et al. (2013) salen de tu bibliografía del Tema 15. No he usado Fontich (2026) porque no he encontrado el libro en internet.
+- **Autores:** Cassany et al. (2019), en la introducción, y Fabregat et al. (2023), en el marco teórico, de tus Temas 14 y 17; Moya y Luengo (2023), de tu Tema 2. Dolz et al. (2013), de tu bibliografía del Tema 15, en la metodología.
 - **Comprobar:**
-  - la paráfrasis de Amorós (funciones del lenguaje) es la idea general de la disciplina: ajústala a lo que diga tu temario;
   - Dolz et al. (2013) desarrollan la secuencia didáctica con producción inicial, talleres o módulos y producción final;
   - el paseo es por las calles cercanas al centro, sin dar por hecho ningún comercio ni lugar concreto del pueblo;

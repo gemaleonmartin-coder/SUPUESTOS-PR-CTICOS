@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Martín-Macho y Guadamillas (2022) entienden por mediación de textos adaptar un texto para que otra persona lo comprenda. Adaptar una leyenda a lectura fácil es, por tanto, mediar, y obliga a comprender el original antes de reescribirlo. Por su parte, Camblor et al. (2024) recogen, entre las nuevas tendencias de la didáctica de la lengua, la integración de las tecnologías digitales y de los textos multimodales, como la biblioteca digital.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde adaptar una leyenda moviliza saberes de Lengua y de Educación Artística. Por su parte, Fabregat et al. (2023) conciben el lenguaje como herramienta de pensamiento y de construcción del conocimiento, y por eso reescribir una leyenda en lectura fácil obliga a comprender antes el original.
 
 **Marco normativo.** El artículo 2 del Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». En Andalucía, el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), garantiza en su artículo 7.3 un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Educación Artística, con Conocimiento del Medio y Matemáticas como áreas transversales, en el plano de la Sevilla de Bécquer y la media de palabras por frase; y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023), fija en su anexo II como finalidad del área que el alumnado desarrolle estrategias para hablar, escuchar, leer y escribir de forma integrada, con el fin último de formar personas capaces de comunicarse de manera eficaz y ética. Por último, las Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria, conciben la lectura como fenómeno transversal a toda área, pues el alumnado pasa de aprender a leer a aprender leyendo.
 
@@ -114,13 +114,13 @@ En cuanto a las medidas, el capítulo IV de la Orden de 30 de mayo de 2023 disti
 
 Alonso, A., Mociño, I., Riobóo, B. y Zabalza, M. A. (Coords.). (2024). *El desafío del aprendizaje cooperativo en la Universidad*. Narcea.
 
-Camblor, B., Parrales, A. B. y Avello, R. (Coords.). (2024). *Nuevas tendencias en investigación e innovación en didáctica de la lengua y la literatura*. Octaedro.
-
 CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
 
 Cassany, D., Luna, M. y Sanz, G. (2019). *Enseñar lengua*. Graó.
 
-Martín-Macho, A. y Guadamillas, M. V. (2022). *Mediación lingüística en la enseñanza de lenguas: Aportaciones del «Volumen complementario» y recursos para el aula*. Octaedro. https://doi.org/10.36006/09127-4
+Fabregat, S., Sánchez, C. y Jódar, R. (Coords.). (2023). *Didáctica de la lengua y la literatura: Diez temas actuales*. Graó.
+
+Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
 
@@ -142,20 +142,20 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 
 ## BORRADOR (lo que no se escribe en el examen)
 
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque de lengua, Fabregat et al. (2023), de tus Temas 14 y 17. Cassany et al. (2019) sigue en la introducción. Salen del marco Martín-Macho y Guadamillas (2022) y Camblor et al. (2024), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Tipo** (Libreta mágica): T2b (escritura y comprensión), con T3 (inclusión) y T5b (efeméride de centro), por eso hay 4.1.
 - **Cómo responde al enunciado:**
   - transformación digital: biblioteca digital en Book Creator, audios, códigos QR y blog del centro, con el principio pedagógico de las tecnologías (letra c);
   - inclusión: lectura fácil y pictogramas, validación con una asociación y con el alumnado de segundo;
   - metodologías de éxito: grupos interactivos con voluntariado de las familias (actuación educativa de éxito) y tutoría entre iguales.
-- **Idea:** adaptar a lectura fácil cuatro leyendas de Bécquer es una tarea de mediación (Martín-Macho y Guadamillas): para reescribir hay que comprender a fondo, así que trabaja a la vez comprensión, escritura y oralidad (audios y lectura a segundo).
+- **Idea:** adaptar a lectura fácil cuatro leyendas de Bécquer es una tarea de mediación: para reescribir hay que comprender a fondo, así que trabaja a la vez comprensión, escritura y oralidad (audios y lectura a segundo).
 - **Efeméride:** 20 de noviembre, Día Mundial de la Infancia, de la instrucción de efemérides 2026-2027 que recoge la Libreta. En 2026 cae en viernes.
 - **Lo aprendido de los temas 6 y 18, aplicado aquí:** cita de Johnson (verificada en la Libreta para T2 lengua) con pregunta retórica; efeméride y sesiones en la introducción y en el 4.2; frase de entrada y Papalia y Martorell; Mario y Lucía; áreas transversales; principios solo en metodología; bloques sin códigos; orientaciones por área; DUA en la secuencia; familias; cultura andaluza (Bécquer, Sevilla); actividad complementaria con aportación real; párrafo final; 4.2.4 fijo.
 - **Introducción (corregida):** frase de tu Tema 14 (Johnson) con tu comentario, el dato de PIRLS 2021 de la Libreta, la pregunta del supuesto, el autor de tus temas de lengua, Cassany et al. (2019), con tu frase «Siguiendo esta idea…», y tu artículo 16.2 de la LOE. Es la misma introducción en los Temas 14, 15 y 16 (solo cambia la pregunta), y el dato y el autor se repiten en el 17 y el 18.
 - **Apertura alternativa, válida para cualquier supuesto (Tema 3):** «Ningún aprendizaje significativo puede ocurrir sin una relación significativa», escribió James P. Comer. Como sostiene este psiquiatra infantil, la relación entre docente y estudiante es la base del aprendizaje, y se extiende a las familias, pues la colaboración con ellas exige comunicación bidireccional y participación real, no solo información. ¿Y cómo construirla si una parte del alumnado no entiende lo que lee? Esta relevancia se refleja en la normativa, pues la LOE recoge en su artículo 91.1, como función del profesorado, «la tutoría de los alumnos, la dirección y la orientación de su aprendizaje y el apoyo en su proceso educativo, en colaboración con las familias». Si la usas, sustituye a la frase y a su comentario, y el artículo 91.1 puede ir en lugar del párrafo de la LOE; el autor y el resto de la introducción no cambian.
 - **Marco normativo:** frases de tu Tema 14: la definición de competencias clave (artículo 2 del Real Decreto), la finalidad del área en el anexo II de la Orden y las Instrucciones de lectura («de aprender a leer a aprender leyendo»), más el artículo 7.3 del Decreto 101/2023. Quito la cita del anexo I del Real Decreto, la Orden de 29 de marzo de 2021 (DigComp) y la Ley 6/2022, que no están en tu tema.
 - **Concreción curricular:** una competencia principal (Lengua, competencia específica 4, criterio 4.1.a completo, bloque de comunicación y descriptor CCL2 explicado) y otra resumida (Educación Artística, competencia específica 3). La escritura de la adaptación sigue en la secuencia, sin criterio propio.
-- **Autores:** Martín-Macho y Guadamillas (2022) y Camblor et al. (2024) salen de tu bibliografía del Tema 14. No he usado Romera y Bueno (2022) porque no he encontrado el libro en internet.
+- **Autores:** Cassany et al. (2019), en la introducción, y Fabregat et al. (2023), en el marco teórico, de tus Temas 14 y 17; Moya y Luengo (2023), de tu Tema 2.
 - **Comprobar:**
-  - Camblor et al.: tu lista pone 2024, la primera edición de Octaedro es de diciembre de 2023. La paráfrasis sale del título y del tema del libro: ajústala a tu temario;
   - la frase de Johnson va sin año ni referencia, como en tu tema;
   - la asociación es genérica: no doy nombre de ninguna entidad del pueblo. La norma de lectura fácil es la UNE 153101:2018 EX, por si quieres nombrarla;

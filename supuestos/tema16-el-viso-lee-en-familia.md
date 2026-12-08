@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Jover (2025) sostiene que formar lectores exige un plan lector con estrategias compartidas por todo el centro, de modo que la feria es una pieza de ese plan. Por su parte, Centelles (2020) propone itinerarios lectores que avanzan de la lectura modelada a la compartida, la guiada y la independiente, una progresión que aquí culmina en la lectura en familia.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde preparar una feria lectora moviliza saberes de Lengua y de Educación Artística. Por su parte, Fabregat et al. (2023) conciben el lenguaje como herramienta de pensamiento y de construcción del conocimiento, y la lectura en familia prolonga ese aprendizaje fuera del aula.
 
 **Marco normativo.** El artículo 2 del Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». En Andalucía, el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), fija como objetivo «conocer y respetar el patrimonio cultural de Andalucía» (artículo 5.o), del que forman parte los cuentos populares que recogió el alcalareño Antonio Rodríguez Almodóvar, y garantiza en su artículo 7.3 un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Educación Artística, con Conocimiento del Medio y Matemáticas como áreas transversales, en el tiempo libre de los abuelos y la gráfica del grupo; y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023), fija en su anexo II como finalidad del área que el alumnado desarrolle estrategias para hablar, escuchar, leer y escribir de forma integrada, con el fin último de formar personas capaces de comunicarse de manera eficaz y ética. Por último, las Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria, conciben la lectura como fenómeno transversal a toda área, pues el alumnado pasa de aprender a leer a aprender leyendo.
 
@@ -120,9 +120,9 @@ CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://ud
 
 Cassany, D., Luna, M. y Sanz, G. (2019). *Enseñar lengua*. Graó.
 
-Centelles, J. (2020). *El abrazo de la literatura: Itinerarios lectores para infantil y primaria*. Graó.
+Fabregat, S., Sánchez, C. y Jódar, R. (Coords.). (2023). *Didáctica de la lengua y la literatura: Diez temas actuales*. Graó.
 
-Jover, P. (2025). *Aprender a formar lectores: Estrategias para la elaboración de un plan lector*. Ediciones SM.
+Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
 
@@ -144,6 +144,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 
 ## BORRADOR (lo que no se escribe en el examen)
 
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque de lengua, Fabregat et al. (2023), de tus Temas 14 y 17. Cassany et al. (2019) sigue en la introducción. Salen del marco Jover (2025) y Centelles (2020), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Tipo** (Libreta mágica): T2a (hábito lector), con T5b (evento de centro ligado a una efeméride).
 - **Nueva temática:** fuera la Generación del 27 (y con ella la cita de Lorca). Ahora el eje es la lectura en familia como forma de aprovechar el tiempo libre, a las puertas del verano.
 - **Efeméride:** 15 de mayo, Día Internacional de las Familias, que está en la instrucción de efemérides 2026-2027 que recoge la Libreta. En 2027 cae en sábado, por eso la feria es el viernes 14.
@@ -162,5 +163,4 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 - **Apertura alternativa, válida para cualquier supuesto (Tema 3):** «Ningún aprendizaje significativo puede ocurrir sin una relación significativa», escribió James P. Comer. Como sostiene este psiquiatra infantil, la relación entre docente y estudiante es la base del aprendizaje, y se extiende a las familias, pues la colaboración con ellas exige comunicación bidireccional y participación real, no solo información. ¿Puede contagiarse el gusto por leer sin alguien que lo comparta? Esta relevancia se refleja en la normativa, pues la LOE recoge en su artículo 91.1, como función del profesorado, «la tutoría de los alumnos, la dirección y la orientación de su aprendizaje y el apoyo en su proceso educativo, en colaboración con las familias». Si la usas, sustituye a la frase y a su comentario, y el artículo 91.1 puede ir en lugar del párrafo de la LOE; el autor y el resto de la introducción no cambian.
 - **Comprobar:**
   - la cita de Pennac es de *Como una novela* (Anagrama, traducción de Joaquín Jordá), por si te la preguntan;
-  - que la biblioteca municipal presta lotes a los centros: si no, las mochilas se llenan con libros de la biblioteca escolar;
-  - la paráfrasis de Jover sale del título y del tema del libro: ajústala a tu temario.
+  - que la biblioteca municipal presta lotes a los centros: si no, las mochilas se llenan con libros de la biblioteca escolar.

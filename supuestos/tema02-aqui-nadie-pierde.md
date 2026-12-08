@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde un mismo juego moviliza saberes de Lengua y de Matemáticas en torno a un reto. Además, como señala Elizondo (2026), esta planificación se completa con el Diseño Universal para el Aprendizaje, que anticipa las barreras y diversifica las rutas de aprendizaje.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde un mismo juego moviliza saberes de Lengua y de Matemáticas. Además, como señala Elizondo (2026), esta planificación se completa con el Diseño Universal para el Aprendizaje, que anticipa las barreras y diversifica las rutas de aprendizaje.
 
 **Marco normativo.** El artículo 11.1 del Real Decreto 157/2022 define el currículo como el conjunto de objetivos, competencias, contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación, y el anexo II de la Orden de 30 de mayo de 2023 vincula, en cada área, las competencias específicas con los saberes básicos y los criterios de evaluación. Además, el artículo 7.3 del Decreto 101/2023 garantiza un enfoque interdisciplinar, integrador y holístico, que aquí integra Lengua y Matemáticas, con Conocimiento del Medio y Educación Artística como áreas transversales, en la temática andaluza de los juegos y el diseño de los tableros.
 
@@ -142,6 +142,7 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
 
 ## BORRADOR (lo que no se escribe en el examen)
 
+- **Marco teórico (esquema nuevo de autores, diciembre):** ya seguía el esquema: Moya y Luengo (2023), el autor general de situaciones de aprendizaje, y Elizondo (2026), el del bloque general, los dos de tu Tema 2. No cambia.
 - **Tipo** (Libreta mágica): T5d (programación y niveles de decisión), con T4 (convivencia) y T5b (efeméride de centro).
 - **Cómo responde al enunciado:**
   - situación de aprendizaje integrada: Lengua y Matemáticas comparten un mismo reto y un mismo producto (el juego con su reglamento), con Conocimiento del Medio y Educación Artística como áreas transversales;

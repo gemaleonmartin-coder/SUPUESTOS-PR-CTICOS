@@ -46,9 +46,9 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Una Comunidad de Aprendizaje es un proyecto de transformación del centro que nace del sueño de toda la comunidad, se apoya en el aprendizaje dialógico y abre el aula a familias y voluntariado mediante actuaciones educativas de éxito. Vygotski (1995) sostiene que el aprendizaje surge de la interacción con personas más capaces, dentro de la zona de desarrollo próximo, lo que fundamenta abrir el aula a más personas adultas. Por su parte, García-Carrión et al. (2020) señalan que el aprendizaje dialógico mejora a la vez los resultados académicos y la cohesión social.
+**Marco teórico.** Una Comunidad de Aprendizaje es un proyecto de transformación que nace del sueño de la comunidad, se apoya en el aprendizaje dialógico y abre el aula a familias y voluntariado mediante actuaciones educativas de éxito. Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde grabar un audiolibro moviliza saberes de Lengua y de Educación Artística. Por su parte, Fabregat et al. (2023) conciben el lenguaje como herramienta de pensamiento y de construcción del conocimiento, que la tertulia construye dialogando sobre lo leído.
 
-**Marco normativo.** El artículo 2 del Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». En Andalucía, el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), garantiza en su artículo 7.3 un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Educación Artística, con Conocimiento del Medio y Matemáticas como áreas transversales, en la obra de Juan Ramón Jiménez y la gráfica de la velocidad lectora; y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023), fija en su anexo II como finalidad del área que el alumnado desarrolle estrategias para hablar, escuchar, leer y escribir de forma integrada, con el fin último de formar personas capaces de comunicarse de manera eficaz y ética. Por último, las Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria, conciben la lectura como fenómeno transversal a toda área e incluyen en su tiempo diario «tertulias, clubes, debates dirigidos, así como la presentación oral y escrita de trabajos personales».
+**Marco normativo.** El artículo 2 del Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». En Andalucía, el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), garantiza en su artículo 7.3 un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Educación Artística, con Conocimiento del Medio y Matemáticas como áreas transversales, en la obra de Juan Ramón Jiménez y la gráfica de la velocidad lectora; y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023), fija en su anexo II como finalidad del área que el alumnado desarrolle estrategias para hablar, escuchar, leer y escribir de forma integrada, con el fin de formar personas capaces de comunicarse de manera eficaz y ética. Por último, las Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria, conciben la lectura como fenómeno transversal a toda área e incluyen en su tiempo diario «tertulias, clubes, debates dirigidos, así como la presentación oral y escrita de trabajos personales».
 
 ### 4. PROPUESTA DE INTERVENCIÓN
 
@@ -118,11 +118,11 @@ CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://ud
 
 Cassany, D., Luna, M. y Sanz, G. (2019). *Enseñar lengua*. Graó.
 
-García-Carrión, R., López de Aguileta, G., Padrós, M. y Ramis-Salas, M. (2020). Implications for social impact of dialogic teaching and learning. *Frontiers in Psychology, 11*, 140. https://doi.org/10.3389/fpsyg.2020.00140
+Fabregat, S., Sánchez, C. y Jódar, R. (Coords.). (2023). *Didáctica de la lengua y la literatura: Diez temas actuales*. Graó.
+
+Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
-
-Vygotski, L. S. (1995). *Pensamiento y lenguaje* (A. Kozulin, Ed.). Paidós.
 
 **Referencias normativas**
 
@@ -142,6 +142,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 
 ## BORRADOR (lo que no se escribe en el examen)
 
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque de lengua, Fabregat et al. (2023), de tus Temas 14 y 17. Cassany et al. (2019) sigue en la introducción. Salen del marco Vygotski (1995) y García-Carrión et al. (2020), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Cambios de esta versión, a partir de vuestras correcciones:**
   - en la introducción, la pregunta retórica (como en el Tema 6) y la efeméride;
   - la frase de entrada y el autor del contexto (Papalia y Martorell, 2021);

@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Amorós (2021) plantea que la variación es propia de toda lengua y que ninguna variedad es superior a otra. Desde esta perspectiva, el andaluz no es un castellano mal hablado, sino una modalidad con rasgos propios, como el seseo, el ceceo o la aspiración de la s final. Por su parte, Martín-Macho y Guadamillas (2022) entienden por mediación reformular un mensaje para que otra persona lo comprenda, como hará el intérprete ante el tribunal sin renunciar a su acento.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde preparar un juicio simulado moviliza saberes de oralidad y de reflexión sobre la lengua. Por su parte, Fabregat et al. (2023) conciben el lenguaje como herramienta de pensamiento y de construcción del conocimiento. Toda lengua varía y ninguna variedad es superior a otra: el andaluz no es un castellano mal hablado, sino una modalidad con rasgos propios.
 
 **Marco normativo.** Conforme al artículo 19.2 de la LOMLOE, la oralidad se trabaja en todas las áreas, como al explicar un experimento o justificar un procedimiento matemático. En Andalucía, expresarse con corrección no exige renunciar al propio acento: el artículo 5 del Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023) fija como objetivo «conocer y apreciar la peculiaridad lingüística andaluza en todas sus variedades» (letra ñ), y su artículo 7.3 garantiza un enfoque interdisciplinar, integrador y holístico, con Conocimiento del Medio, Matemáticas y Educación Artística como áreas transversales, en el mapa de las hablas andaluzas, la gráfica del glosario y el himno de Andalucía. Por último, las Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educativo y Formación Profesional, sobre el tratamiento de la lectura para el despliegue de la competencia en comunicación lingüística en Educación Primaria y Educación Secundaria Obligatoria, integran la oralidad en el tiempo diario de lectura mediante «tertulias, clubes, debates dirigidos, así como la presentación oral y escrita de trabajos personales».
 
@@ -114,13 +114,13 @@ En cuanto a las medidas, el capítulo IV de la Orden de 30 de mayo de 2023 disti
 
 Alonso, A., Mociño, I., Riobóo, B. y Zabalza, M. A. (Coords.). (2024). *El desafío del aprendizaje cooperativo en la Universidad*. Narcea.
 
-Amorós, C. (2021). *Didáctica de la lingüística general: Temario y propuesta pedagógica*. Octaedro.
-
 CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
 
 Cassany, D., Luna, M. y Sanz, G. (2019). *Enseñar lengua*. Graó.
 
-Martín-Macho, A. y Guadamillas, M. V. (2022). *Mediación lingüística en la enseñanza de lenguas: Aportaciones del «Volumen complementario» y recursos para el aula*. Octaedro. https://doi.org/10.36006/09127-4
+Fabregat, S., Sánchez, C. y Jódar, R. (Coords.). (2023). *Didáctica de la lengua y la literatura: Diez temas actuales*. Graó.
+
+Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
 
@@ -144,6 +144,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 
 ## BORRADOR (lo que no se escribe en el examen)
 
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque de lengua, Fabregat et al. (2023), de tus Temas 14 y 17. Cassany et al. (2019) sigue en la introducción. Salen del marco Amorós (2021) y Martín-Macho y Guadamillas (2022), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Tipo** (Libreta mágica): T2c (oralidad), con T5b (efeméride de centro), por eso hay 4.1.
 - **Idea:** un juicio simulado en el que el habla andaluza está «acusada» de hablar mal y el grupo la defiende. Es lúdico (juego de rol y gamificación), trabaja todo el plano oral (escucha, exposición, interacción, debate y mediación) y pone en valor la modalidad andaluza frente a los prejuicios.
 - **Lo aprendido de los temas 6 y 18, aplicado aquí:**
@@ -163,9 +164,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
   - secuencia con nombres, familias («Palabras de mis abuelos»), cultura andaluza y actividad complementaria con aportación real;
   - párrafo final de la secuencia;
   - 4.2.4 con las pautas fijas.
-- **Autores:** Cassany et al. (2019), de tu Tema 17, en la introducción. Amorós (2021) y Martín-Macho y Guadamillas (2022) salen de tu bibliografía anterior del Tema 17. Prieto-Andreu et al. (2022) y Alonso et al. (2024), de tu programación.
-  - Amorós (2021), Octaedro, es un manual de lingüística general para la universidad. La paráfrasis («la variación es propia de toda lengua y ninguna variedad es superior») es la idea general de la disciplina: ajústala a lo que diga tu temario del autor.
-  - Martín-Macho y Guadamillas (2022), Octaedro, tratan la mediación del Volumen complementario del MCER.
+- **Autores:** Cassany et al. (2019), en la introducción, y Fabregat et al. (2023), en el marco teórico, de tus Temas 14 y 17; Moya y Luengo (2023), de tu Tema 2. Prieto-Andreu et al. (2022) y Alonso et al. (2024), de tu programación.
 - **Datos que conviene comprobar:**
   - el 28 de febrero es festivo, por eso la vista se celebra el último día lectivo anterior, igual que en tu programación;
   - el salón de plenos lo cede el Ayuntamiento como espacio, sin dar por hecho ningún dato más del pueblo;
