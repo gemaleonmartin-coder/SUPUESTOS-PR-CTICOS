@@ -147,7 +147,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
   - en la introducción, la pregunta retórica (como en el Tema 6) y la efeméride;
   - la frase de entrada y el autor del contexto (Papalia y Martorell, 2021);
   - dos NEAE con nombre (Mario y Lucía);
-  - en el marco teórico, el autor que faltaba (Vygotski, 1995) y una frase con las características de la Comunidad de Aprendizaje;
+  - en el marco teórico, una frase con las características de la Comunidad de Aprendizaje (Vygotski, 1995, salió después: esquema nuevo y regla de no usar autores anteriores a 2018);
   - en el marco normativo, el vínculo transversal con Conocimiento del Medio y Matemáticas;
   - 4.1 más corto;
   - saberes por bloque, sin códigos;

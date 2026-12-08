@@ -72,7 +72,7 @@ La situación de aprendizaje contribuye a los objetivos de etapa e), h) y o), re
 
 La propuesta responde a los principios pedagógicos del artículo 6 del Decreto 101/2023, en especial la lectura, a la que dedica su primer principio pedagógico (letra a), con un tiempo diario no inferior a treinta minutos, aquí dedicado a textos cotidianos, y el desarrollo sostenible y el medio ambiente (letra d), con la reutilización de objetos. Conforme a su artículo 7.2, que pide integrar «referencias a la vida cotidiana y al entorno inmediato», la metodología es activa, motivadora y participativa, parte de los intereses del alumnado y combina el trabajo individual (cada estudiante escribe el anuncio de su objeto), el cooperativo (cada equipo se encarga de un tipo de texto) y el aprendizaje entre iguales (la revisión en pareja de los borradores).
 
-La metodología principal es el aprendizaje basado en proyectos, organizado como una secuencia didáctica de géneros (Dolz et al., 2013): producción inicial, talleres y producción final. Se trabaja en equipos heterogéneos de cuatro, formados a partir del sociograma, con roles rotativos y técnicas cooperativas (Alonso et al., 2024) como los lápices al centro, en el que el equipo dialoga con los lápices en el centro de la mesa y solo escribe tras llegar a un acuerdo, y el folio giratorio, en el que cada borrador pasa por los demás miembros y cada uno aporta una mejora, además del 1-2-4.
+La metodología principal es el aprendizaje basado en proyectos, que culmina en una acción final comprometida con la realidad (Vergara, 2021), aquí el mercadillo. Se trabaja en equipos heterogéneos de cuatro, formados a partir del sociograma, con roles rotativos y técnicas cooperativas (Alonso et al., 2024) como los lápices al centro, en el que el equipo dialoga con los lápices en el centro de la mesa y solo escribe tras llegar a un acuerdo, y el folio giratorio, en el que cada borrador pasa por los demás miembros y cada uno aporta una mejora, además del 1-2-4.
 
 Por último, conforme a la orientación metodológica que el anexo II de la Orden de 30 de mayo de 2023 da a la competencia específica 5 de Lengua, los textos se elaboran «en el contexto de las relaciones interpersonales en el aula, o con la intención de organizar o compartir información», y escribir implica «planificar a partir de modelos o pautas, revisar de manera individual o compartida y editar».
 
@@ -118,13 +118,13 @@ CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://ud
 
 Cassany, D., Luna, M. y Sanz, G. (2019). *Enseñar lengua*. Graó.
 
-Dolz, J., Gagnon, R., Sánchez, V. y Mosquera, S. (2013). *Producción escrita y dificultades de aprendizaje*. Graó.
-
 Fabregat, S., Sánchez, C. y Jódar, R. (Coords.). (2023). *Didáctica de la lengua y la literatura: Diez temas actuales*. Graó.
 
 Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
+
+Vergara, J. J. (2021). *Un aula, un proyecto: El ABP y la nueva educación a partir de 2020*. Narcea.
 
 **Referencias normativas**
 
@@ -144,7 +144,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 
 ## BORRADOR (lo que no se escribe en el examen)
 
-- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque de lengua, Fabregat et al. (2023), de tus Temas 14 y 17. Cassany et al. (2019) sigue en la introducción. Salen del marco Amorós (2021); Dolz et al. (2013) se queda en la metodología, con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque de lengua, Fabregat et al. (2023), de tus Temas 14 y 17. Cassany et al. (2019) sigue en la introducción. Salen del marco Amorós (2021) y, por la regla de no usar autores anteriores a 2018, Dolz et al. (2013) de la metodología, sustituido por Vergara (2021); las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Tipo** (Libreta mágica): T2b (lengua funcional y textos), con T1b (sostenibilidad) y T5b (efeméride de centro), por eso hay 4.1.
 - **Cómo responde al enunciado:**
   - funcional: cada texto tiene un uso real en el mercadillo (anunciar, informar, regular, invitar, pregonar);
@@ -157,7 +157,7 @@ Instrucciones de 21 de junio de 2023, de la Viceconsejería de Desarrollo Educat
 - **Apertura alternativa, válida para cualquier supuesto (Tema 3):** «Ningún aprendizaje significativo puede ocurrir sin una relación significativa», escribió James P. Comer. Como sostiene este psiquiatra infantil, la relación entre docente y estudiante es la base del aprendizaje, y se extiende a las familias, pues la colaboración con ellas exige comunicación bidireccional y participación real, no solo información. ¿Y qué relación más significativa que la que nace al intercambiar? Esta relevancia se refleja en la normativa, pues la LOE recoge en su artículo 91.1, como función del profesorado, «la tutoría de los alumnos, la dirección y la orientación de su aprendizaje y el apoyo en su proceso educativo, en colaboración con las familias». Si la usas, sustituye a la frase y a su comentario, y el artículo 91.1 puede ir en lugar del párrafo de la LOE; el autor y el resto de la introducción no cambian.
 - **Marco normativo:** el mismo que en el Tema 14, con frases de tu Tema 14 (competencias clave, finalidad del área e Instrucciones de lectura) y el artículo 7.3 del Decreto 101/2023. Quito la definición de la competencia en comunicación lingüística del anexo I y la frase de la instrucción tercera, que no estaban en tu tema.
 - **Concreción curricular:** una competencia principal (competencia específica 5, criterio 5.1.a, bloque de comunicación y descriptor CCL1 explicado con tus palabras del Tema 17) y otra resumida de la misma área (competencia específica 4). Es la misma competencia principal que en el Tema 2.
-- **Autores:** Cassany et al. (2019), en la introducción, y Fabregat et al. (2023), en el marco teórico, de tus Temas 14 y 17; Moya y Luengo (2023), de tu Tema 2. Dolz et al. (2013), de tu bibliografía del Tema 15, en la metodología.
+- **Autores:** Cassany et al. (2019), en la introducción, y Fabregat et al. (2023), en el marco teórico, de tus Temas 14 y 17; Moya y Luengo (2023), de tu Tema 2. Vergara (2021), de tu libreta definitiva y de la Libreta mágica, en la metodología.
 - **Comprobar:**
-  - Dolz et al. (2013) desarrollan la secuencia didáctica con producción inicial, talleres o módulos y producción final;
+  - Vergara (2021): el ABP culmina en una acción final comprometida con la realidad (comprueba la idea en tu libreta);
   - el paseo es por las calles cercanas al centro, sin dar por hecho ningún comercio ni lugar concreto del pueblo;
