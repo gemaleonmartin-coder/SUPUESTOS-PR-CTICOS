@@ -26,7 +26,7 @@
 
 ### 1. INTRODUCCIÓN Y JUSTIFICACIÓN
 
-«Damos forma a nuestras herramientas y, después, ellas nos dan forma a nosotros», escribió John Culkin. Hoy esa herramienta es la inteligencia artificial (en adelante, IA), que ha irrumpido en la sociedad y cambia la forma de percibir la realidad. Sin embargo, ¿qué realidad devuelve? Si la escuela da la espalda a esta tecnología, el alumnado aprenderá de ella también sus sesgos, como el olvido de las mujeres.
+«Damos forma a nuestras herramientas y, después, ellas nos dan forma a nosotros», escribió John Culkin. Hoy esa herramienta es la inteligencia artificial (en adelante, IA), que ha irrumpido en la sociedad y cambia la forma de percibir la realidad. Sin embargo, ¿qué realidad devuelve? La UNESCO (2024) comprobó que los grandes modelos de lenguaje asocian a las mujeres con el hogar y la familia, y a los hombres con los negocios y la carrera profesional. Si la escuela da la espalda a esta tecnología, el alumnado aprenderá de ella sus sesgos, como el olvido de las mujeres.
 
 Por eso, como sostiene Gómez (2026), el profesorado debe cuestionar, comprender e integrar la IA, para enseñar a usarla de forma adecuada y crítica. Así lo respalda la Ley Orgánica 2/2006, de 3 de mayo, de Educación (LOE), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), que recoge entre sus fines la plena inserción del alumnado en la sociedad digital (artículo 2.1.l) y, entre sus principios, la igualdad efectiva entre hombres y mujeres (artículo 1.l).
 
@@ -80,13 +80,13 @@ Por último, conforme a la orientación metodológica que el anexo II de la Orde
 
 La secuencia se desarrolla en doce sesiones a partir del reto de descubrir por qué la IA olvida a las mujeres, culmina en el estreno del pódcast el 8 de marzo y se organiza en cinco fases.
 
-**Motivación y activación (sesiones 1 y 2).** «Una voz del pasado»: el avatar de dibujo de la maestra, creado con Voki, cuenta quiénes eran las recoveras del pueblo, y el grupo lo comenta con la rutina «Veo, pienso, me pregunto», que activa lo que ya sabe (DUA, pauta 3.1). Después, desde la cuenta docente en la pizarra digital, cada equipo pide a la IA seis andaluces importantes de distintas épocas, mitad hombres y mitad mujeres. Casi solo aparecen hombres: el grupo lo representa en una gráfica de barras y debate con un 1-2-4 por qué ocurre. Con el banco de coeducación, cada equipo elige una andaluza de una época distinta, y el quinto, las recoveras.
+**Motivación y activación (sesiones 1 y 2).** «Una voz del pasado»: el avatar de dibujo de la maestra cuenta quiénes eran las recoveras del pueblo, y el grupo lo comenta con la rutina «Veo, pienso, me pregunto», que activa lo que ya sabe (DUA, pauta 3.1). Después, desde la cuenta docente en la pizarra digital, cada equipo pide a la IA seis andaluces importantes de distintas épocas, mitad hombres y mitad mujeres. Casi solo aparecen hombres: el grupo lo representa en una gráfica de barras y debate con un 1-2-4 por qué ocurre. Con el banco de coeducación, cada equipo elige una andaluza de una época distinta, y el quinto, las recoveras.
 
-**Exploración (sesiones 3 a 5).** «Entrevistamos a la IA»: con un folio giratorio, la clase elabora una batería común de preguntas, y cada equipo la plantea a dos o tres IA, anotando en una tabla qué coincide y qué no. Quienes verifican, reunidos como grupo de expertos, comprueban los datos en las biografías de la biblioteca y, con los lápices al centro, cada equipo decide si se trata de un dato o de un bulo (criterio 6.1.a de Lengua). La fase se cierra con la actividad complementaria «Tras la huella de las recoveras», una salida a su escultura, donde una vecina, nieta de una recovera, cuenta el oficio, y el quinto equipo graba allí su entrevista, con la única fuente que la IA no tiene: la memoria del pueblo.
+**Exploración (sesiones 3 a 5).** «Entrevistamos a la IA»: con un folio giratorio, la clase elabora una batería común de preguntas, y cada equipo la plantea a dos o tres IA. Quienes verifican, reunidos como grupo de expertos, comprueban los datos en las biografías de la biblioteca y, con los lápices al centro, cada equipo decide si se trata de un dato o de un bulo (criterio 6.1.a de Lengua). La fase se cierra con la actividad complementaria «Tras la huella de las recoveras», una salida a su escultura, donde una vecina, nieta de una recovera, cuenta el oficio, y el quinto equipo graba allí su entrevista, con la única fuente que la IA no tiene: la memoria del pueblo.
 
-**Estructuración (sesiones 6 a 8).** «Primero, en papel»: cada equipo redacta a mano lo que quiere contar de su protagonista mediante escritura cooperativa con corrección por parejas, con una plantilla de guion en tres niveles de ayuda (DUA, pauta 8.2). Después, la sitúa en la línea del tiempo mural junto a los personajes que dio la IA, que queda, por fin, en igualdad (competencia específica 8 de Conocimiento del Medio).
+**Estructuración (sesiones 6 a 8).** «Primero, en papel»: cada equipo redacta a mano lo que quiere contar de su protagonista y lo corrige por parejas, con una plantilla de guion en tres niveles de ayuda (DUA, pauta 8.2). Después, la sitúa en la línea del tiempo mural junto a los personajes que dio la IA, que queda en igualdad (competencia específica 8 de Conocimiento del Medio).
 
-**Aplicación (sesiones 9 a 11).** «En antena»: el guion definitivo se organiza en tres bloques: la mujer y su época, la entrevista con las respuestas ya verificadas y «cómo lo investigamos», con los errores y sesgos encontrados. Cada equipo prepara un apoyo visual en Canva con imágenes de época creadas con IA, siempre con el rótulo «Imagen creada con IA» y sin retratos realistas, y graba su episodio.
+**Aplicación (sesiones 9 a 11).** «En antena»: el guion definitivo une la mujer y su época, la entrevista verificada y los sesgos encontrados. Cada equipo prepara un apoyo visual en Canva con imágenes de época creadas con IA, siempre con el rótulo «Imagen creada con IA» y sin retratos realistas, y graba su episodio.
 
 **Conclusión y difusión (sesión 12).** «Las que la IA olvidó»: los dos grupos de quinto estrenan el pódcast ante las familias y valoran con la rutina «Antes pensaba… ahora pienso» qué ha cambiado en su mirada sobre las mujeres de la historia (DUA, pauta 7.2: un reto real y con público).
 
@@ -126,6 +126,8 @@ Sánchez, E., Colomo, E. y Ruiz, J. (Coords.). (2020). *Tecnologías de la infor
 
 Torrego, J. C. y Monge, C. (Coords.). (2018). *Inclusión educativa y aprendizaje cooperativo*. Síntesis.
 
+UNESCO. (2024). *Challenging systematic prejudices: An investigation into bias against women and girls in large language models*. UNESCO.
+
 **Referencias normativas**
 
 Ley Orgánica 2/2006, de 3 de mayo, de Educación (BOE núm. 106), modificada por la Ley Orgánica 3/2020, de 29 de diciembre (BOE núm. 340).
@@ -154,12 +156,12 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
   - en la secuencia, sin nombres de mujeres concretas, con una actividad complementaria real (salida a la escultura de las recoveras) y un párrafo final de contextos, agrupamientos, escenarios, procesos, recursos y técnicas;
   - atención a la diversidad y referencias nuevas.
 - **Revisión de diciembre (una frase y un autor; máximo 2.600 palabras hasta la secuencia):**
-  - la introducción queda con la frase de Culkin y un solo autor, Gómez (2026), de tu Tema 6. He quitado el dato de la UNESCO y su referencia;
+  - la introducción queda con la frase de Culkin y un solo autor, Gómez (2026), de tu Tema 6. He quitado el dato de la UNESCO y su referencia (después ha vuelto);
   - la frase de Culkin va sin año ni referencia, como las frases célebres de tus temas;
   - el criterio 3.1.a de Lengua lleva la misma redacción que en los demás supuestos;
   - recortes: el marco DigComp en una frase, la retroalimentación «Te regalo, te pido prestado» y el principio de la lectura (letra a).
 - **Revisión de esta ronda (intro sin autores, normativa de tus temas, una competencia principal):**
-  - introducción (corregida): la frase de Culkin, Gómez (2026), de tu Tema 6, como autor, y tu párrafo de la LOE. El dato de la UNESCO (2024) de tu supuesto original sigue fuera; si lo quieres, va detrás de la frase;
+  - introducción (corregida): la frase de Culkin, Gómez (2026), de tu Tema 6, como autor, y tu párrafo de la LOE. Vuelve, a petición tuya, el dato de la UNESCO (2024) de tu supuesto original, detrás de la pregunta, con su referencia;
   - marco normativo: la regulación del currículo (Tema 2), la definición de competencias clave del artículo 2 del Real Decreto (Temas 12 y 14), el artículo 7.3 y el objetivo o) del Decreto 101/2023 (Tema 12) y la Orden de 29 de marzo de 2021, que venía en tu supuesto original. Quito DigComp 3.0 (Cosgrove y Cachia, 2025) y la Ley Orgánica 3/2018, que no están en tus temas;
   - concreción: Lengua, competencia específica 6, criterio 6.1.a, bloque de comunicación y descriptor CCL3 explicado; Conocimiento del Medio, competencia específica 8 resumida (igualdad de género, ODS 5);
   - metodología: la orientación que la Orden da a la competencia específica 6 de Lengua y a la 8 de Conocimiento del Medio, y el folio giratorio y el grupo de expertos explicados.
