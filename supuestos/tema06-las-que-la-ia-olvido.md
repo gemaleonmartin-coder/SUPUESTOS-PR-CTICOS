@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde entrevistar a la IA moviliza saberes de Lengua y de Conocimiento del Medio. Además, como señala Elizondo (2026), esta planificación se completa con el Diseño Universal para el Aprendizaje, que anticipa las barreras y diversifica las rutas de aprendizaje. Así, los roles rotativos harán que ellas también manejen los dispositivos y ellos también escriban.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde entrevistar a la IA moviliza saberes de Lengua y de Conocimiento del Medio. Además, Sánchez y Ariza (2026) defienden la conexión del aula con la vida: cuando un reto moviliza varias áreas, el alumnado comprende para qué sirve lo que estudia, como al descubrir los sesgos de la IA.
 
 **Marco normativo.** El artículo 2 del Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, define las competencias clave como «desempeños que se consideran imprescindibles para que el alumnado pueda progresar con garantías de éxito en su itinerario formativo, y afrontar los principales retos y desafíos globales y locales». En Andalucía, el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), garantiza en su artículo 7.3 un enfoque interdisciplinar, integrador y holístico, que aquí une Lengua y Conocimiento del Medio, con Matemáticas y Educación Artística como áreas transversales, en la gráfica y el pódcast, y su artículo 5 fija como objetivo «conocer y respetar el patrimonio cultural de Andalucía» (letra o), que cobra vida con las recoveras. Por último, la Orden de 29 de marzo de 2021, por la que se establecen los marcos de la Competencia Digital en el sistema educativo no universitario de la Comunidad Autónoma de Andalucía, distingue la competencia digital del centro, del profesorado y del alumnado y las familias (artículos 3 a 5).
 
@@ -72,7 +72,7 @@ La situación de aprendizaje contribuye a que el alumnado se inicie en el uso de
 
 La propuesta responde a los principios pedagógicos del artículo 6 del Decreto 101/2023, en especial la integración de las tecnologías de la información y la comunicación desde todas las áreas (letra c), con la IA, y el patrimonio cultural y la historia de Andalucía (letra g), con las recoveras. Conforme a su artículo 7.2, la metodología es activa, motivadora y participativa, parte de los intereses del alumnado y combina el trabajo individual (cada estudiante redacta sus preguntas), el cooperativo (el episodio de cada equipo) y el aprendizaje entre iguales (quien verifica enseña a su equipo lo aprendido).
 
-La metodología principal es el aprendizaje cooperativo, en equipos heterogéneos de cuatro formados a partir del sociograma, con roles rotativos de entrevista, verificación, guion y locución. Se apoya en técnicas cooperativas (Alonso et al., 2024) como el folio giratorio, en el que cada miembro escribe una pregunta y pasa el folio al siguiente, y el grupo de expertos, en el que quienes verifican en cada equipo se reúnen para contrastar los datos y después lo enseñan al suyo, además del 1-2-4 y los lápices al centro. Como explican Basilotta y García (2023), las metodologías activas se potencian con las tecnologías digitales, como varias IA o Canva.
+La metodología principal es el aprendizaje cooperativo, en equipos heterogéneos de cuatro formados a partir del sociograma, con roles rotativos de entrevista, verificación, guion y locución, para que ellas también manejen los dispositivos y ellos también escriban. Se apoya en técnicas cooperativas (Alonso et al., 2024) como el folio giratorio, en el que cada miembro escribe una pregunta y pasa el folio al siguiente, y el grupo de expertos, en el que quienes verifican en cada equipo se reúnen para contrastar los datos y después lo enseñan al suyo, además del 1-2-4 y los lápices al centro. Como explican Basilotta y García (2023), las metodologías activas se potencian con las tecnologías digitales, como varias IA o Canva.
 
 Por último, conforme a la orientación metodológica que el anexo II de la Orden de 30 de mayo de 2023 da a la competencia específica 6 de Lengua, como «tener acceso a la información no garantiza por sí mismo el conocimiento», la búsqueda se acompaña de «la reflexión guiada que permita evaluar su fiabilidad, seguridad y pertinencia, distinguiendo entre hechos y opiniones»; y en Conocimiento del Medio, la competencia específica 8 busca «prevenir prejuicios y actitudes discriminatorias».
 
@@ -118,13 +118,13 @@ Basilotta, V. y García, A. (2023). *Metodologías activas aplicando tecnología
 
 CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
 
-Elizondo, C. (2026). *Neuropedagogía y DUA 3.0*. Octaedro.
-
 Gómez, I. M. (2026). *Inteligencia artificial y profesorado: Cuestionar, comprender e integrar la IA en el aprendizaje*. Narcea.
 
 Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
+
+Sánchez, C. y Ariza, M. L. (Coords.). (2026). *El enfoque integrado en educación: ¿Qué dimensiones tiene tu aula?* Narcea.
 
 UNESCO. (2024). *Challenging systematic prejudices: An investigation into bias against women and girls in large language models*. UNESCO.
 
@@ -147,7 +147,7 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
 ## BORRADOR (lo que no se escribe en el examen)
 
 - **Correcciones de diciembre (en todos los supuestos):** un solo objetivo de etapa en el 4.2.1, desarrollado (i, por el enunciado de IA; el d) de igualdad era la otra opción); marco normativo con tres normas: Real Decreto 157/2022 (artículo 2), Decreto 101/2023 (artículos 7.3 y 5.o) y Orden de 29 de marzo de 2021, que es la norma de lo que pide el enunciado (IA y competencia digital), ya que no hay lectura, biblioteca ni resolución de problemas; salen la LOE y la Orden de 30 de mayo de 2023, que pasa con su nombre completo al 4.2.1; y la línea general de actuación pedagógica empieza por un sustantivo («el fomento del uso crítico…»).
-- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), y uno del bloque general, Elizondo (2026), los dos de tu Tema 2. Salen del marco Sánchez et al. (2020) y Torrego y Monge (2018), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque general, Sánchez y Ariza (2026), de tu Tema 12; Elizondo (2026) sale porque no quieres autores de atención a la diversidad en el marco. Los roles rotativos para romper el reparto entre chicas y chicos pasan del marco a la metodología. Salen del marco Sánchez et al. (2020) y Torrego y Monge (2018), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Cambios de esta versión:**
   - dos NEAE con nombre (Mario, dislexia, y Lucía, TDAH) en lugar del alumno tímido y la alumna escayolada;
   - frase de entrada y autor en el contexto (Papalia y Martorell, 2021, de tu programación);

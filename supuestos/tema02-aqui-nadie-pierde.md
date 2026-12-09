@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde un mismo juego moviliza saberes de Lengua y de Matemáticas. Además, como señala Elizondo (2026), esta planificación se completa con el Diseño Universal para el Aprendizaje, que anticipa las barreras y diversifica las rutas de aprendizaje.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde un mismo juego moviliza saberes de Lengua y de Matemáticas. Además, Sánchez y Ariza (2026) defienden la conexión del aula con la vida: cuando un reto moviliza varias áreas, el alumnado comprende para qué sirve lo que estudia.
 
 **Marco normativo.** El artículo 11.1 del Real Decreto 157/2022 define el currículo como el conjunto de objetivos, competencias, contenidos enunciados en forma de saberes básicos, métodos pedagógicos y criterios de evaluación, y el anexo II de la Orden de 30 de mayo de 2023 vincula, en cada área, las competencias específicas con los saberes básicos y los criterios de evaluación. Además, el artículo 7.3 del Decreto 101/2023 garantiza un enfoque interdisciplinar, integrador y holístico, que aquí integra Lengua y Matemáticas, con Conocimiento del Medio y Educación Artística como áreas transversales, en la temática andaluza de los juegos y el diseño de los tableros.
 
@@ -90,7 +90,7 @@ La secuencia se desarrolla en doce sesiones a partir del reto de crear juegos en
 
 **Aplicación (sesiones 9 a 11).** «Probamos y equilibramos»: cada equipo juega veinte partidas con su prototipo, anota cuántas gana, calcula la frecuencia y, si el juego resulta demasiado fácil o difícil, ajusta las reglas a partir de la probabilidad del dado. Después, los equipos intercambian los juegos: otro equipo juega solo con el reglamento escrito y señala los pasos confusos, que se reescriben. Por último, cada equipo ensaya en pareja cómo explicar sus reglas. Mario será el portavoz de su equipo y Lucía diseña la portada de la caja.
 
-**Conclusión y difusión (sesión 12).** «Aquí nadie pierde»: el viernes 29 de enero, en la actividad complementaria «Ludoteca de la paz», los dos grupos de quinto abren la biblioteca escolar a los demás cursos y a las familias, y cada equipo explica sus reglas y juega con ellos. La actividad aporta lo que el aula no tiene: jugadores reales de todas las edades. Los juegos se quedan en la biblioteca para los recreos y cada equipo dona una copia a la biblioteca municipal. El grupo reflexiona con la rutina «Antes pensaba… ahora pienso» (DUA, pauta 7.2: un reto real y con público).
+**Conclusión y difusión (sesión 12).** «Aquí nadie pierde»: el viernes 29 de enero, en la actividad complementaria «Ludoteca de la paz», los dos grupos de quinto abren la biblioteca escolar a los demás cursos y a las familias, y cada equipo explica sus reglas y juega con ellos. La actividad aporta lo que el aula no tiene: jugadores reales de todas las edades. Cada equipo dona una copia de su juego a la biblioteca municipal. El grupo reflexiona con la rutina «Antes pensaba… ahora pienso» (DUA, pauta 7.2: un reto real y con público).
 
 En conjunto, la secuencia recorre el contexto primario o familiar, con los juegos en casa y las familias en la ludoteca; el secundario o escolar, con los demás cursos; y el terciario, institucional y social, con la biblioteca municipal. Alterna el trabajo individual, por parejas, en pequeño grupo y en gran grupo, en escenarios como el aula, el hogar y la biblioteca escolar, y avanza en la taxonomía de Bloom, de recordar en la activación a crear en el diseño del juego. Emplea recursos como juegos de mesa, dados, cartulinas y listas de control, técnicas cooperativas como el 1-2-4, el folio giratorio y los lápices al centro, y una actividad complementaria, la «Ludoteca de la paz», en la que confluyen el juego, la convivencia y las familias.
 
@@ -118,13 +118,13 @@ Alonso, A., Mociño, I., Riobóo, B. y Zabalza, M. A. (Coords.). (2024). *El des
 
 CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
 
-Elizondo, C. (2026). *Neuropedagogía y DUA 3.0*. Octaedro.
-
 López, F. (2020). *El currículo y la educación en el siglo XXI: La preparación del futuro y el enfoque por competencias*. Narcea.
 
 Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
+
+Sánchez, C. y Ariza, M. L. (Coords.). (2026). *El enfoque integrado en educación: ¿Qué dimensiones tiene tu aula?* Narcea.
 
 **Referencias normativas**
 
@@ -143,7 +143,7 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
 ## BORRADOR (lo que no se escribe en el examen)
 
 - **Correcciones de diciembre (en todos los supuestos):** un solo objetivo de etapa en el 4.2.1, desarrollado (c); marco normativo con tres normas: no cambia, porque ya tenía tres (Real Decreto 157/2022, Orden de 30 de mayo de 2023 y Decreto 101/2023); la Orden se queda porque no hay lectura ni resolución de problemas, y la biblioteca solo presta el espacio; y la línea general de actuación pedagógica empieza por un sustantivo («el desarrollo del aprendizaje cooperativo…»).
-- **Marco teórico (esquema nuevo de autores, diciembre):** ya seguía el esquema: Moya y Luengo (2023), el autor general de situaciones de aprendizaje, y Elizondo (2026), el del bloque general, los dos de tu Tema 2. No cambia.
+- **Marco teórico (esquema nuevo de autores, diciembre):** Moya y Luengo (2023), el autor general de situaciones de aprendizaje, de tu Tema 2, y Sánchez y Ariza (2026), el del bloque general, de tu Tema 12; Elizondo (2026) sale porque no quieres autores de atención a la diversidad en el marco.
 - **Tipo** (Libreta mágica): T5d (programación y niveles de decisión), con T4 (convivencia) y T5b (efeméride de centro).
 - **Cómo responde al enunciado:**
   - situación de aprendizaje integrada: Lengua y Matemáticas comparten un mismo reto y un mismo producto (el juego con su reglamento), con Conocimiento del Medio y Educación Artística como áreas transversales;
@@ -156,6 +156,6 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
 - **Apertura alternativa, válida para cualquier supuesto (Tema 3):** «Ningún aprendizaje significativo puede ocurrir sin una relación significativa», escribió James P. Comer. Como sostiene este psiquiatra infantil, la relación entre docente y estudiante es la base del aprendizaje, y se extiende a las familias, pues la colaboración con ellas exige comunicación bidireccional y participación real, no solo información. ¿Y dónde se construye mejor esa relación que en un juego en el que nadie pierde? Esta relevancia se refleja en la normativa, pues la LOE recoge en su artículo 91.1, como función del profesorado, «la tutoría de los alumnos, la dirección y la orientación de su aprendizaje y el apoyo en su proceso educativo, en colaboración con las familias». Si la usas, sustituye a la frase y a su comentario, y el artículo 91.1 puede ir en lugar del párrafo de la LOE; el autor y el resto de la introducción no cambian.
 - **Marco normativo:** frases de tu Tema 2 (artículo 11.1 del Real Decreto 157/2022 y anexo II de la Orden) y el artículo 7.3 del Decreto 101/2023. Quito la cita del anexo III del Real Decreto y la del artículo 7.1 del Decreto 101/2023, que no estaban en tu tema.
 - **Concreción curricular:** una competencia principal (Lengua, competencia específica 5, criterio 5.1.a, bloque de comunicación y descriptor CCL1 explicado) y otra resumida (Matemáticas, competencia específica 8, con tu frase del Tema 2). La probabilidad sigue en la secuencia como actividad, sin criterio propio.
-- **Autores:** López (2020), en la introducción, y Moya y Luengo (2023) y Elizondo (2026), en el marco teórico, salen de tu Tema 2, con sus referencias tal como las tienes. Alonso et al. (2024), de tu programación.
+- **Autores:** López (2020), en la introducción, y Moya y Luengo (2023), en el marco teórico, salen de tu Tema 2, y Sánchez y Ariza (2026), también en el marco, de tu Tema 12, con sus referencias tal como las tienes. Alonso et al. (2024), de tu programación.
 - **Comprobar:**
   - la biblioteca municipal es la única referencia al entorno, igual que en el Tema 16.

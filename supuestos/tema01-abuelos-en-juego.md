@@ -46,7 +46,7 @@ Toda propuesta parte de la realidad en la que se aplica, por lo que conviene sit
 
 ### 3. MARCO TEÓRICO Y NORMATIVO
 
-**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde un mismo juego popular moviliza saberes de Educación Física y de Conocimiento del Medio. Además, como señala Elizondo (2026), esta planificación se completa con el Diseño Universal para el Aprendizaje, que anticipa las barreras y diversifica las rutas de aprendizaje, como al adaptar cada juego para que puedan jugar todos. Entre los seis y los doce años se consolidan la lateralidad, el esquema corporal y la estructuración espacio-temporal, y hacia los diez las habilidades motrices básicas se combinan y refinan en otras específicas. Por eso, en quinto, el alumnado puede analizar, adaptar y dirigir juegos con reglas.
+**Marco teórico.** Moya y Luengo (2023) sitúan en las situaciones de aprendizaje el punto donde se integran todos los elementos del currículo, como aquí, donde un mismo juego popular moviliza saberes de Educación Física y de Conocimiento del Medio. Además, Sánchez y Ariza (2026) defienden la conexión del aula con la vida: cuando un reto moviliza varias áreas, el alumnado comprende para qué sirve lo que estudia, como al recuperar los juegos de sus abuelos para cuidar su salud. Entre los seis y los doce años se consolidan la lateralidad, el esquema corporal y la estructuración espacio-temporal, y hacia los diez las habilidades motrices básicas se combinan y refinan en otras específicas. Por eso, en quinto, el alumnado puede analizar, adaptar y dirigir juegos con reglas.
 
 **Marco normativo.** El currículo se regula, en el ámbito estatal, en el Real Decreto 157/2022, de 1 de marzo, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria. En Andalucía lo concreta el Decreto 101/2023, de 9 de mayo, por el que se establece la ordenación y el currículo de la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Decreto 101/2023), y la Orden de 30 de mayo de 2023, por la que se desarrolla el currículo correspondiente a la etapa de Educación Primaria en la Comunidad Autónoma de Andalucía (en adelante, Orden de 30 de mayo de 2023). Como el alumnado es una unidad biopsicosocial, no una suma de compartimentos estancos, el artículo 3 de la Orden de 30 de mayo de 2023 promueve situaciones de aprendizaje que integren las distintas áreas y atiendan a sus intereses y necesidades, y el artículo 7.3 del Decreto 101/2023 garantiza un enfoque interdisciplinar, integrador y holístico, que aquí une Educación Física y Conocimiento del Medio, con Lengua Castellana y Literatura, Matemáticas y Educación Artística como áreas transversales, en la entrevista, la gráfica y la guía.
 
@@ -118,11 +118,11 @@ Batlle, R. (2020). *Aprendizaje-servicio: Compromiso social en acción*. Santill
 
 CAST. (2024). *Universal Design for Learning Guidelines version 3.0*. https://udlguidelines.cast.org
 
-Elizondo, C. (2026). *Neuropedagogía y DUA 3.0*. Octaedro.
-
 Moya, J. y Luengo, F. (2023). *Desarrollo curricular LOMLOE: Teoría y práctica*. Grupo Anaya.
 
 Papalia, D. E. y Martorell, G. (2021). *Desarrollo humano* (14.ª ed.). McGraw-Hill.
+
+Sánchez, C. y Ariza, M. L. (Coords.). (2026). *El enfoque integrado en educación: ¿Qué dimensiones tiene tu aula?* Narcea.
 
 **Referencias normativas**
 
@@ -143,7 +143,7 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
 ## BORRADOR (lo que no se escribe en el examen)
 
 - **Correcciones de diciembre (en todos los supuestos):** un solo objetivo de etapa en el 4.2.1, desarrollado (k); marco normativo con tres normas: Real Decreto 157/2022, Decreto 101/2023 (artículo 7.3) y Orden de 30 de mayo de 2023 (artículo 3), porque no hay lectura, biblioteca ni resolución de problemas; salen la LOE y el artículo 91.1.e de la LOMLOE, y la idea de la unidad biopsicosocial se queda; y la línea general de actuación pedagógica empieza por un sustantivo («la promoción de hábitos de vida saludable…»).
-- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), y uno del bloque general, Elizondo (2026), los dos de tu Tema 2. Salen del marco Garrote y Avilés (2022) y Guillén (2026), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
+- **Marco teórico (esquema nuevo de autores, diciembre):** un autor general de situaciones de aprendizaje, el mismo en todos los supuestos, Moya y Luengo (2023), de tu Tema 2, y uno del bloque general, Sánchez y Ariza (2026), de tu Tema 12; Elizondo (2026) sale porque no quieres autores de atención a la diversidad en el marco. Salen del marco Garrote y Avilés (2022) y Guillén (2026), con sus referencias; las ideas que el supuesto necesitaba se quedan, sin autor.
 - **Tipo** (Libreta mágica): T1c (salud y hábitos de vida), con T5b (efeméride de centro), por eso hay 4.1.
 - **Cómo responde al enunciado:**
   - dos áreas: Educación Física y Conocimiento del Medio;
@@ -157,7 +157,7 @@ Orden de 30 de mayo de 2023 (BOJA núm. 104), modificada por la Orden de 31 de a
 - **Marco normativo:** frases de tus temas: la regulación del currículo (Tema 2), el artículo 3 de la Orden (Tema 1; el artículo 91.1.e de la LOMLOE sale en diciembre), y el artículo 7.3 del Decreto 101/2023. Quito la cita del anexo I del Real Decreto y la de los juegos autóctonos de la Orden, que no estaban en tus temas.
 - **Concreción curricular:** una competencia principal (Educación Física, competencia específica 1, criterio 1.1.a, bloque de vida activa y saludable y descriptor STEM5 explicado) y otra resumida (Conocimiento del Medio, competencia específica 4). El descriptor STEM5 está explicado con el texto del anexo I del Real Decreto 157/2022, resumido.
 - **Metodología:** la orientación es el texto que la Orden da a la competencia específica 1 de Educación Física (habla incluso de las combas) y a la 4 de Conocimiento del Medio.
-- **Autores:** Papalia y Martorell (2021), en la introducción y en el contexto, de tu Tema 1; Moya y Luengo (2023) y Elizondo (2026), en el marco teórico, de tu Tema 2. Batlle (2020) y Alonso et al. (2024), de tu programación.
+- **Autores:** Papalia y Martorell (2021), en la introducción y en el contexto, de tu Tema 1; Moya y Luengo (2023), de tu Tema 2, y Sánchez y Ariza (2026), de tu Tema 12, en el marco teórico. Batlle (2020) y Alonso et al. (2024), de tu programación.
 - **Comprobar:**
   - el centro de salud es genérico, sin dar por hecho ningún dato más del pueblo;
   - el maestro de Educación Física puede ser el propio tutor o tutora si es especialista.
