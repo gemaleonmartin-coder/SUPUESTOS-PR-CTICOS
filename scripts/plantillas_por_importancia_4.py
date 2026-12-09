@@ -154,7 +154,7 @@ class Plantillas(PB.Constructor):
     # Distinta de la de la libreta (allí, un bloque azul marino arriba): una banda vertical verde petróleo a la
     # izquierda, el título en serif, el índice con sus páginas y la leyenda en un recuadro; mismo tono académico.
     PETROLEO, CREMA_BANDA, TINTA = '1D4E59', 'F3E9D2', '1F2D33'
-    INDICE = [('Siglas: qué significan y dónde se definen', 'Siglas: qué'),
+    INDICE = [('Siglas: qué significan y dónde salen', 'Siglas: qué'),
               ('Ejemplos por bloque: general, Lengua, Matemáticas, Conocimiento del Medio y Artística',
                'Ejemplos por bloque'),
               ('1. Introducción y justificación', '1. Introducción'),
@@ -201,8 +201,7 @@ class Plantillas(PB.Constructor):
         leyenda += pp(r('El número naranja de cada hueco lleva a sus opciones, justo debajo del cuadro. Lo fijo va en el '
                         'cuadro y no lleva nada debajo. En gris, de dónde sale cada ejemplo o cómo se usa. Los números de '
                         'los apartados son los del índice del supuesto, y cada uno empieza con sus reglas. Autores, de '
-                        '2018 en adelante; las frases célebres, sin año. Sin siglas: las normas van con su título completo y cada sigla, '
-                        'con su nombre la primera vez, como en el examen; la tabla de siglas está antes del apartado 1.', tam=9.5, color='4A5A60'), antes=60, jc='both')
+                        '2018 en adelante; las frases célebres, sin año. Sin siglas: las normas van con su título completo.', tam=9.5, color='4A5A60'), antes=60, jc='both')
         caja = (f'<w:tbl><w:tblPr><w:tblW w:w="{cuerpo - 567}" w:type="dxa"/><w:tblLayout w:type="fixed"/>'
                 f'<w:tblCellMar><w:left w:w="0" w:type="dxa"/><w:right w:w="0" w:type="dxa"/></w:tblCellMar></w:tblPr>'
                 f'<w:tblGrid><w:gridCol w:w="{cuerpo - 567}"/></w:tblGrid><w:tr><w:trPr><w:cantSplit/></w:trPr><w:tc>'
@@ -350,13 +349,9 @@ class Plantillas(PB.Constructor):
             self.p('', despues=30)
 
     def siglas(self):
-        """Qué significa cada sigla del supuesto y en qué apartado se define, en el orden del supuesto."""
-        self.titulo('Siglas: qué significan y dónde se definen', salto=True)
-        self.p(PB._run('En el examen, cada sigla se escribe la primera vez con su nombre completo y «(en adelante, …)», '
-                       'y cada norma, con su título completo; después, ya se puede usar la sigla o el nombre corto. Van '
-                       'en el orden en que salen en el supuesto.', tam=9.5, color=PB.GRIS_TXT, cursiva=True),
-               despues=100, alin='both')
-        cab = ['Sigla o nombre corto', 'Qué significa', 'Dónde se define y cómo']
+        """Qué significa cada sigla del supuesto y dónde sale por primera vez, en el orden del supuesto."""
+        self.titulo('Siglas: qué significan y dónde salen', salto=True)
+        cab = ['Sigla o nombre corto', 'Qué significa', 'Dónde sale por primera vez']
         anchos = [3.4, 7.6, 6.4]
         t = self.d.add_table(rows=len(O.SIGLAS) + 1, cols=3)
         t.autofit = False
@@ -392,9 +387,6 @@ class Plantillas(PB.Constructor):
     def por_bloque(self):
         """Lo que se estudia una vez y sirve para todos los supuestos del bloque: una tabla por bloque."""
         self.titulo('Ejemplos por bloque: general, Lengua, Matemáticas, Conocimiento del Medio y Artística', salto=True)
-        self.p(PB._run('Lo que se estudia una vez y sirve para todos los supuestos del bloque. Cada ejemplo está '
-                       'desarrollado en las opciones de su apartado; lo marcado como «nueva» o «compruébalo» no sale de '
-                       'tus temas.', tam=9.5, color=PB.GRIS_TXT, cursiva=True), despues=100, alin='both')
         anchos = [3.6, 13.8]
         for bloque, area, filas in O.POR_BLOQUE:
             fuerte, suave, texto = AREA[area] if area else (PB.AZUL, 'F4F7F9', 'FFFFFF')
