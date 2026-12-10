@@ -34,11 +34,11 @@ import plantillas_v24_c1 as C1  # noqa: E402
 import plantillas_v24_c2 as C2  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24.docx')
+SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24_1.docx')
 FUENTE, TAM = 'Times New Roman', 14
 ANCHO_V, ANCHO_H = 17.0, 25.7          # ancho útil en cm, vertical y horizontal (márgenes de 2 cm)
 
-# Bloques: nombre, fondo y color del texto
+# Bloques: nombre, fondo del título y color del título
 BLOQUES = {
     'todos': ('PARA TODOS LOS BLOQUES', 'F2F2F2', '404040'),
     'general': ('BLOQUE GENERAL', 'EDE7F6', '5B3F8C'),
@@ -52,6 +52,7 @@ INSIGNIA = {'1': ('1.ª OPCIÓN', 'FFFFFF', '404040'), 'C': ('COMODÍN {n}', '00
             'D': ('COMODÍN {n} ◆', '000000', 'D9D9D9'), 'N': ('NORMA', 'FFFFFF', '7F6000')}
 HUECO, NUM, NOTA, OSCURO = 'B45309', 'D97706', '666666', '1F2D33'
 CAJA_FONDO, CAJA_BORDE = 'FFF8E1', 'D4A72C'
+MARCO, VIÑETA = 'BFBFBF', '404040'          # marco de los recuadros y viñetas del contenido, sin color
 TOKEN = re.compile(r'\[(\d+)\|([^\[\]]+)\]|\[([^\[\]]+)\]|\*\*(.+?)\*\*')
 
 _SIG_RPR = ('w:fitText', 'w:vertAlign', 'w:rtl', 'w:cs', 'w:em', 'w:lang', 'w:eastAsianLayout',
@@ -289,6 +290,20 @@ class Hoja:
         c = t.cell(0, 0)
         return c
 
+    def caja_titulada(self, cont, titulo, fondo, color, borde=MARCO, subrayado=False):
+        """Recuadro con el título en una franja de color y el contenido en blanco. Devuelve la celda del contenido."""
+        ancho = self._ancho(cont)
+        if not titulo:
+            return self.caja(cont, None, borde=borde, ancho=ancho)
+        t = self._tabla(cont, 2, 1, [ancho], bordes=borde)
+        self._espaciador(cont if cont is not None else self.doc)
+        arriba = t.cell(0, 0)
+        self._fondo(arriba, fondo)
+        p = self.par(arriba)
+        formato(p, antes=1, despues=1, keep=True)        # el título no se queda solo al final de una página
+        run(p, titulo, b=True, u=subrayado, color=color)
+        return t.cell(1, 0)
+
     def _ancho(self, cont):
         if cont is not None and hasattr(cont, '_tc'):
             return max(cont.width.cm - 0.4, 4) if cont.width else self.ancho - 1
@@ -399,25 +414,18 @@ class Hoja:
         return p
 
     def reglas(self, epigrafe, reglas):
-        c = self.caja(None, 'F3F4F6', izq='404040')
+        c = self.caja_titulada(None, 'EPÍGRAFE Y REGLAS QUE NO SE NEGOCIAN', 'E7E8EB', '404040')
         p = self.par(c)
-        formato(p, despues=2)
-        run(p, 'EPÍGRAFE Y REGLAS QUE NO SE NEGOCIAN', b=True, color='404040')
-        p = self.par(c)
-        formato(p, despues=4)
+        formato(p, antes=2, despues=4)
         run(p, 'Epígrafe: ', b=True)
         run(p, epigrafe, b=True, color=OSCURO)
-        self.lista(c, reglas, color='404040')
+        self.lista(c, reglas, color=VIÑETA)
 
     def plantilla(self, etiqueta, texto):
-        c = self.caja(None, CAJA_FONDO, borde=CAJA_BORDE)
-        if etiqueta:
+        c = self.caja_titulada(None, etiqueta.upper() if etiqueta else '', CAJA_FONDO, '7F6000', borde=CAJA_BORDE)
+        for k, trozo in enumerate(texto.split('\n\n')):
             p = self.par(c)
-            formato(p, despues=2)
-            run(p, etiqueta.upper(), b=True, color='7F6000')
-        for trozo in texto.split('\n\n'):
-            p = self.par(c)
-            formato(p, despues=3, jc='j')
+            formato(p, antes=2 if k == 0 else 0, despues=3, jc='j')
             escribe(p, trozo)
 
     def hueco(self, n, texto):
@@ -429,10 +437,7 @@ class Hoja:
 
     def bloque(self, clave, items, cont=None):
         nombre, fondo, color = BLOQUES[clave]
-        c = self.caja(cont, fondo, izq=color)
-        p = self.par(c)
-        formato(p, despues=3)
-        run(p, nombre, b=True, u=True, color=color)
+        c = self.caja_titulada(cont, nombre, fondo, color)   # solo el título va en color
         k = 0
         for it in items:
             tipo = it[0]
@@ -449,9 +454,9 @@ class Hoja:
                     formato(p, despues=3)
                     escribe(p, it[1])
                 if len(it) > 2 and it[2]:
-                    self.lista(c, it[2], color=color, forzar=len(it) > 3 and bool(it[3]))
+                    self.lista(c, it[2], color=VIÑETA, forzar=len(it) > 3 and bool(it[3]))
             elif tipo == 'l':                    # solo lista
-                self.lista(c, it[1], color=color, forzar=len(it) > 2 and bool(it[2]))
+                self.lista(c, it[1], color=VIÑETA, forzar=len(it) > 2 and bool(it[2]))
             elif tipo == 't':                    # tabla dentro del bloque
                 self.tabla(c, it[1])
             elif tipo == 'u':                    # subtítulo subrayado
@@ -467,7 +472,7 @@ class Hoja:
                 self.insignia(p, tipo, k)
                 escribe(p, it[1])
                 if len(it) > 2 and it[2]:
-                    self.lista(c, it[2], color=color, forzar=len(it) > 3 and bool(it[3]))
+                    self.lista(c, it[2], color=VIÑETA, forzar=len(it) > 3 and bool(it[3]))
 
     # --- portada, índice y normativa
     def portada(self):
@@ -479,7 +484,7 @@ class Hoja:
         run(p, 'Plantillas por importancia', b=True, tam=30, color=OSCURO)
         p = self.par()
         formato(p, despues=30, jc='c')
-        run(p, 'Versión 24 · 10 de diciembre de 2026', i=True, color='444444')
+        run(p, 'Versión 24.1 · 10 de diciembre de 2026', i=True, color='444444')
         c = self.caja(None, 'FAFAFA', borde='BFBFBF')
         p = self.par(c)
         formato(p, despues=4)
@@ -565,7 +570,7 @@ def construye(paginas=None):
     h.normativa(C1.NORMATIVA)
     for a in APARTADOS:
         h.apartado(a)
-    h.doc.core_properties.title = 'Plantillas por importancia, versión 24'
+    h.doc.core_properties.title = 'Plantillas por importancia, versión 24.1'
     h.doc.core_properties.author = ''
     h.doc.save(SALIDA)
 
