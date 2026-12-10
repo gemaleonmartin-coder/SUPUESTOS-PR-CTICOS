@@ -34,8 +34,9 @@ import plantillas_v24_c1 as C1  # noqa: E402
 import plantillas_v24_c2 as C2  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24_1.docx')
+SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24_2.docx')
 FUENTE, TAM = 'Times New Roman', 14
+FUENTE_TITULO, TAM_TITULO = 'Arial', 18          # títulos de cada epígrafe del supuesto
 ANCHO_V, ANCHO_H = 17.0, 25.7          # ancho útil en cm, vertical y horizontal (márgenes de 2 cm)
 
 # Bloques: nombre, fondo del título y color del título
@@ -76,8 +77,8 @@ def limpio(texto):
     return t.replace('**', '')
 
 
-def fuente(r, tam=TAM):
-    r.font.name = FUENTE
+def fuente(r, tam=TAM, letra=FUENTE):
+    r.font.name = letra
     r.font.size = Pt(tam)
     rpr = r._element.get_or_add_rPr()
     rf = rpr.find(qn('w:rFonts'))
@@ -85,12 +86,12 @@ def fuente(r, tam=TAM):
         rf = OxmlElement('w:rFonts')
         rpr.insert(0, rf)
     for a in ('w:ascii', 'w:hAnsi', 'w:eastAsia', 'w:cs'):
-        rf.set(qn(a), FUENTE)
+        rf.set(qn(a), letra)
 
 
-def run(p, texto, b=False, i=False, color=None, tam=TAM, sup=False, u=False, fondo=None):
+def run(p, texto, b=False, i=False, color=None, tam=TAM, sup=False, u=False, fondo=None, letra=FUENTE):
     r = p.add_run(texto)
-    fuente(r, tam)
+    fuente(r, tam, letra)
     if b:
         r.bold = True
     if i:
@@ -235,7 +236,11 @@ class Hoja:
     def _tabla(self, cont, filas, columnas, anchos, bordes=None, izq=None, fondo=None):
         cont = cont if cont is not None else self.doc
         if hasattr(cont, '_tc'):
+            ps = cont.paragraphs
+            vacia = len(ps) == 1 and not ps[0].runs and ps[0]._p.pPr is None and not cont.tables
             t = cont.add_table(rows=filas, cols=columnas)
+            if vacia:                                      # la tabla va arriba del todo, sin línea en blanco encima
+                ps[0]._p.addprevious(t._tbl)
         else:
             t = self.doc.add_table(rows=filas, cols=columnas)
         t.alignment = WD_TABLE_ALIGNMENT.LEFT
@@ -410,7 +415,7 @@ class Hoja:
         p = self.par()
         formato(p, antes=0, despues=8, keep=True, salto=not getattr(self, '_nueva', False))
         self._nueva = False
-        run(p, texto, b=True, tam=18, color=OSCURO)
+        run(p, texto, b=True, tam=TAM_TITULO, color=OSCURO, letra=FUENTE_TITULO)
         return p
 
     def reglas(self, epigrafe, reglas):
@@ -484,7 +489,7 @@ class Hoja:
         run(p, 'Plantillas por importancia', b=True, tam=30, color=OSCURO)
         p = self.par()
         formato(p, despues=30, jc='c')
-        run(p, 'Versión 24.1 · 10 de diciembre de 2026', i=True, color='444444')
+        run(p, 'Versión 24.2 · 10 de diciembre de 2026', i=True, color='444444')
         c = self.caja(None, 'FAFAFA', borde='BFBFBF')
         p = self.par(c)
         formato(p, despues=4)
@@ -508,7 +513,7 @@ class Hoja:
     def indice(self, entradas):
         p = self.par()
         formato(p, despues=10, salto=True)
-        run(p, 'Índice', b=True, tam=18, color=OSCURO)
+        run(p, 'Índice', b=True, tam=TAM_TITULO, color=OSCURO, letra=FUENTE_TITULO)
         for texto, _ in entradas:
             p = self.par()
             formato(p, despues=4, sangria=0.6 if texto[:1] == '4' and texto.count('.') > 2 else 0)
@@ -570,9 +575,24 @@ def construye(paginas=None):
     h.normativa(C1.NORMATIVA)
     for a in APARTADOS:
         h.apartado(a)
-    h.doc.core_properties.title = 'Plantillas por importancia, versión 24.1'
+    h.doc.core_properties.title = 'Plantillas por importancia, versión 24.2'
     h.doc.core_properties.author = ''
     h.doc.save(SALIDA)
+
+
+def _titulo_en(pagina, busca):
+    """¿Empieza una línea de la página con el título, aunque ocupe dos líneas?"""
+    lineas = [linea.strip() for linea in pagina.split('\n')]
+    for i, linea in enumerate(lineas):
+        if not linea or not busca.startswith(linea):
+            continue
+        junto, j = linea, i
+        while junto != busca and j + 1 < len(lineas) and lineas[j + 1] and busca.startswith(junto + ' ' + lineas[j + 1]):
+            j += 1
+            junto += ' ' + lineas[j]
+        if junto == busca:
+            return True
+    return False
 
 
 def paginas_del_indice():
@@ -585,7 +605,7 @@ def paginas_del_indice():
     res = {}
     for texto, busca in INDICE:
         for k, pagina in enumerate(pags[2:], start=3):
-            if any(linea.strip() == busca for linea in pagina.split('\n')):
+            if _titulo_en(pagina, busca):
                 res[texto] = k
                 break
     return res
