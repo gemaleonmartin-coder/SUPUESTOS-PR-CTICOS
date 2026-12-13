@@ -1,4 +1,4 @@
-"""Plantillas por importancia, versión 24: 4.1. Centro y 4.2. Aula (y reúne 4.2.1 a 4.2.4 de c3 y c4).
+"""Plantillas por importancia, versión 24: 4.1. Centro y 4.2. Aula (y reúne 4.2.1 a 4.2.5 de c3 y c4).
 
 4.1 recupera entera la plantilla de la versión 22.5, con la frase de los criterios pedagógicos (artículo 21.3.c) tal
 cual, y añade los ejemplos de tus supuestos (temas 1, 2, 6 y 14 a 18) y de tu libreta definitiva, por bloques.

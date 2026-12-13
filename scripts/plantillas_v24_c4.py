@@ -1,12 +1,16 @@
-"""Plantillas por importancia, versión 24: 4.2.3. Secuencia didáctica y 4.2.4. Atención a la diversidad.
+"""Plantillas por importancia, versión 24: 4.2.3. Secuencia didáctica, 4.2.4. Atención a la diversidad y 4.2.5. Evaluación.
 
 4.2.3: se abre con el párrafo de materiales de la versión 22.5, al que suben la cultura andaluza y las familias;
 después, las cinco fases tal como las tenías, con la evidencia (criterio, ejercicio e instrumento) y el DUA para todo
 el grupo (3.1 en la motivación; 8.2 y 7.2 a lo largo del desarrollo); y el párrafo final, con los procesos cognitivos de
 tu programación en lugar de Bloom. Tablas: el DUA fase a fase, las evidencias e instrumentos fijos de tu programación y
 los nueve procesos cognitivos con su ejemplo.
-4.2.4: la introducción con la LOMLOE y CAST (2024), solo los dos ejemplos del DUA (Mario y Lucía), el capítulo IV y la
-tabla de los tipos de NEAE con la pauta que mejor les sirve.
+En la secuencia, mínimo tres evidencias, una por criterio.
+4.2.4, sota, caballo y rey: la introducción con la LOMLOE y CAST (2024); un ejemplo fijo por estudiante con NEAE (modelado,
+pautas o segmentación de actividades, cada uno con su pauta del DUA 3.0); las tres medidas generales fijas, los programas
+en el área del supuesto y los programas específicos por ámbitos; y la tabla de los tipos de NEAE con su ejemplo fijo.
+4.2.5: dos párrafos fijos, la evaluación del alumnado con la calificación, y la de las medidas de atención a la diversidad
+y la práctica docente.
 Marcas: [n|hueco] con opciones; [hueco] libre; **negrita**; « § » abre la nota gris (tema o fuente).
 """
 
@@ -109,8 +113,9 @@ SECUENCIA = {
     'reglas': [
         'Se abre con los materiales, la cultura andaluza y las familias. Las sesiones, la efeméride y el reto ya están '
         'en el 4.2: no se repiten.',
-        'Cinco fases con nombre. En la fase que evalúa, la evidencia: el criterio, el ejercicio y el instrumento, '
-        'siempre los de tu programación.',
+        'Cinco fases con nombre. No hace falta evidencia en todas las actividades: un mínimo de tres, y su número '
+        'depende de los criterios que se trabajen, porque lo suyo es un ejemplo por criterio. Cada evidencia, con el '
+        'criterio, el ejercicio y el instrumento de tu programación.',
         'El DUA para todo el grupo va aquí, no en el 4.2.4: la 3.1, fija en la motivación y la primera vez con el '
         'nombre completo («pauta 3.1 del Diseño Universal para el Aprendizaje, en adelante DUA»); la 8.2 y la 7.2, a lo '
         'largo del desarrollo, «(DUA, pauta 8.2)».',
@@ -295,16 +300,16 @@ SECUENCIA = {
          '**Motivación y activación (sesiones 1 y 2).** «[Nombre]»: [qué se hace], que activa lo que ya sabe (pauta 3.1 '
          'del Diseño Universal para el Aprendizaje, en adelante DUA). Como evaluación inicial, [5|instrumento], que se '
          'repetirá al final. Se plantea entonces el reto: «[título]».\n\n'
-         '**Exploración (sesiones 3 a 5).** «[Nombre]»: [qué se hace, con una técnica cooperativa]. Como primera '
-         'evidencia del criterio [6|código] de [área], [ejercicio], que se valora con [instrumento] para '
-         'retroalimentar.\n\n'
+         '**Exploración (sesiones 3 a 5).** «[Nombre]»: [qué se hace, con una técnica cooperativa]. Como evidencia '
+         'del criterio [6|código] de [área], [ejercicio], que se valora con [instrumento] para retroalimentar.\n\n'
          '**Estructuración (sesiones 6 a 8).** «[Nombre]»: [qué se hace], con una plantilla en tres niveles de ayuda '
-         '(DUA, pauta 8.2) y el apoyo del profesorado de Pedagogía Terapéutica dentro del aula.\n\n'
+         '(DUA, pauta 8.2) y el apoyo del profesorado de Pedagogía Terapéutica dentro del aula. [El ejercicio] es la '
+         'evidencia del criterio [código], que se valora con [instrumento].\n\n'
          '**Aplicación (sesiones 9 a 11).** «[Nombre]»: [qué se hace] y la actividad complementaria «[nombre]», que '
          'aporta lo que el aula no tiene: [7|aportación].\n\n'
          '**Conclusión y difusión (sesión 12).** «[Nombre]»: [producto ante el público] (DUA, pauta 7.2: un reto real y '
-         'con público). [El producto] es la evidencia final del criterio, que se valora con [instrumento], y el grupo '
-         'reflexiona con [8|rutina o escalera] y repite [la evaluación inicial] para comprobar su progreso.'),
+         'con público). [El producto] es la evidencia final del criterio [código], que se valora con [instrumento], y el '
+         'grupo reflexiona con [8|rutina o escalera] y repite [la evaluación inicial] para comprobar su progreso.'),
         ('hueco', 5, 'Evaluación inicial, que se repite al final para comparar'),
         ('bloques', [
             ('todos', [
@@ -328,8 +333,8 @@ SECUENCIA = {
                 ]),
             ]),
         ]),
-        ('hueco', 6, 'Evidencia: el criterio, el ejercicio y el instrumento § Como en tu programación: las primeras '
-                     'evidencias, para retroalimentar; la final, para calificar'),
+        ('hueco', 6, 'Evidencias: el criterio, el ejercicio y el instrumento § Mínimo tres, una por criterio; como '
+                     'en tu programación, las primeras, para retroalimentar, y la final, para calificar'),
         ('bloques', [
             ('todos', [
                 ('1', 'Para un producto escrito u oral: la rúbrica de un solo punto, como la del romance antes de '
@@ -577,71 +582,72 @@ SECUENCIA = {
 }
 
 # ================================================================================================= 4.2.4
+_GRIS = 'EDEDED'
+
 NEAE = {
-    'titulo': 'Los tipos de NEAE y la pauta del DUA 3.0 que mejor les sirve',
-    'cab': ['Pauta del DUA 3.0', 'Tipo de NEAE', 'Ejemplo para escribir'],
+    'titulo': 'Los tipos de NEAE y su ejemplo fijo: modelado, pautas o segmentación de actividades',
+    'cab': ['Ejemplo fijo y pauta del DUA 3.0', 'Tipo de NEAE', 'Cómo se concreta'],
     'anchos': [4.6, 4.6, 7.8],
     'filas': [
-        # --- 6.3: orden y anticipación
-        ['6.3 «Organizar la información y los recursos» § Acción y expresión',
-         'Trastorno por déficit de atención e hiperactividad § Necesidades educativas especiales',
-         'cada sesión se presenta en una agenda visual de pasos numerados, con un temporizador § Lucía, en tus '
-         'supuestos'],
-        ['', 'Trastorno del espectro autista',
-         'la agenda visual anticipa una estructura fija de sesión, con pictogramas en los espacios del centro § Libreta '
-         'mágica'],
-        ['', 'Discapacidad intelectual, retraso madurativo o capacidad intelectual límite § Esta última, dificultad de '
-             'aprendizaje',
-         'cada tarea se divide en pasos cortos y secuenciados, con pictogramas y autoinstrucciones § Programación y '
-         'libreta mágica'],
-        # --- 2.2: barreras en el texto o en los números
-        ['2.2 «Respaldar decodificación de textos, notaciones matemáticas y símbolos» § Representación',
+        # --- modelado: 5.3
+        ['**Modelado** · 5.3 «Desarrollar fluidez con apoyo gradual para la práctica y el desempeño» § DUA 3.0: '
+         '«Utilice modelos diferenciados para emular»',
          'Dislexia § Dificultades de aprendizaje',
-         'los textos se escuchan antes con el Lector inmersivo, y su ficha se apoya en pictogramas § Mario, en tus '
-         'supuestos'],
+         'la docente lee antes en voz alta el texto, como modelo, y después lo escucha con el Lector inmersivo '
+         '§ Mario; libreta mágica: «lectura previa o en voz alta»'],
+        ['', 'Discapacidad intelectual o retraso madurativo',
+         'el modelo de la tarea terminada, a la vista, para imitarlo paso a paso § Manual: «el aprendizaje por '
+         'modelos»; libreta mágica: «modelo de la tarea terminada a la vista»'],
+        # --- pautas: 6.3
+        ['**Pautas** · 6.3 «Organizar la información y los recursos» § DUA 3.0: «Utilice organizadores gráficos y '
+         'plantillas»',
+         'Trastorno del espectro autista',
+         'pictogramas en los espacios del centro y una agenda visual con la estructura fija de la sesión § Libreta '
+         'mágica'],
         ['', 'Discalculia',
-         'el material manipulativo apoya la notación matemática, como las regletas o los bloques de base 10 § Tu libreta '
-         'definitiva; la plantilla de problemas, con la 6.3'],
+         'la plantilla de resolución de problemas, con las preguntas en orden y los datos organizados § Tu libreta '
+         'definitiva: «encaja con la consideración 6.3»'],
         ['', 'Trastornos del desarrollo del lenguaje y la comunicación',
-         'las consignas se acompañan de pictogramas y los textos se adaptan a lectura fácil § Tu libreta definitiva'],
-        # --- 1.2 y 1.1: percepción
-        ['1.2 «Apoyar múltiples formas de percibir la información» § Representación',
-         'Discapacidad auditiva § Necesidades educativas especiales',
-         'en primera fila y de frente, con consignas escritas, subtítulos y apoyos visuales, y el sistema de frecuencia '
-         'modulada § Programación, figura 24'],
-        ['', 'Discapacidad visual: ceguera',
-         'se verbaliza todo lo que se escribe en la pizarra, y los textos, en braille § Libreta mágica'],
-        ['1.1 «Apoyar oportunidades para personalizar la visualización de la información» § Representación',
-         'Discapacidad visual: baja visión',
-         'materiales ampliados, atril y buena luz, en un puesto fijo § Libreta mágica y versión 22.5'],
-        # --- 2.3: la lengua
-        ['2.3 «Cultivar la comprensión y el respeto entre idiomas y dialectos» § Representación',
-         'Desconocimiento grave de la lengua de aprendizaje o incorporación tardía',
-         'apoyo visual, un alumno tutor y un diccionario multilingüe, valorando su lengua y su cultura § Libreta '
-         'mágica'],
-        # --- 4.2 y 5.3: acción y expresión
-        ['4.2 «Optimizar el acceso a herramientas accesibles, así como tecnologías y herramientas de asistencia y '
-         'accesibles» § Acción y expresión',
-         'Discapacidad motora',
+         'las consignas, con pictogramas, y los textos, en lectura fácil § Tu libreta definitiva'],
+        ['', 'Discapacidad auditiva § Necesidades educativas especiales',
+         'las consignas, por escrito, con subtítulos y apoyos visuales, en primera fila y de frente § Programación, '
+         'figura 24; el sistema de frecuencia modulada es una adaptación de acceso'],
+        ['', 'Trastorno del habla: disfemia',
+         'un guion y un ensayo previo, para exponer primero en pequeño grupo § Libreta mágica'],
+        # --- segmentación de actividades: 6.2
+        ['**Segmentación de actividades** · 6.3 «Organizar la información y los recursos» § DUA 3.0: «Utilice listas '
+         'de verificación y guías»; libreta mágica: «Organizar: agenda visual, listas de pasos, plantillas»',
+         'Trastorno por déficit de atención e hiperactividad § Necesidades educativas especiales',
+         'cada sesión se divide en pasos cortos y numerados, en una agenda visual con un temporizador § Lucía; manual: '
+         '«tareas breves y segmentadas»'],
+        ['', 'Capacidad intelectual límite § Dificultades de aprendizaje',
+         'cada tarea se divide en pasos cortos y secuenciados, con pictogramas y más tiempo § Programación, figura 24, y '
+         'manual'],
+        ['', 'Desconocimiento grave de la lengua de aprendizaje o incorporación tardía',
+         'mini roles poco a poco dentro de su grupo cooperativo, como empezar siendo solo el lector del título '
+         '§ Manual, dosier de Diego'],
+        # --- sin ejemplo fijo
+        ['**Sin ejemplo fijo** § Entre paréntesis, su pauta; las ayudas de los sentidos y de la movilidad son '
+         'adaptaciones de acceso (artículo 33.3 b)',
+         'Discapacidad visual: ceguera',
+         'se verbaliza todo lo que se escribe en la pizarra, y los textos, en braille (1.2) § Libreta mágica'],
+        ['', 'Discapacidad visual: baja visión',
+         'materiales ampliados, atril y buena luz, en un puesto fijo (1.1) § Libreta mágica y versión 22.5'],
+        ['', 'Discapacidad motora',
          'el dictado por voz, los pulsadores o el teclado adaptado, con accesibilidad en los espacios y en las salidas '
-         '§ Tu libreta definitiva y versión 22.5'],
-        ['5.3 «Desarrollar fluidez con apoyo gradual para la práctica y el desempeño» § Acción y expresión',
-         'Trastorno del habla: disfemia',
-         'tiempo para expresarse, guion y ensayo previo, y exponer primero en pequeño grupo § Versión 22.5 y libreta '
-         'mágica'],
-        # --- 8.2: la que ya está en la secuencia
-        ['8.2 «Optimizar el desafío y el apoyo» § Compromiso; ya está en tu secuencia',
-         'Altas capacidades intelectuales',
-         'retos de mayor complejidad y tareas de investigación, con la elección del reto § Versión 22.5 y libreta '
-         'mágica'],
+         '(4.2) § Tu libreta definitiva y versión 22.5'],
+        ['', 'Altas capacidades intelectuales',
+         'retos de mayor complejidad y tareas de investigación, con la elección del reto (8.2, ya en tu secuencia), y el '
+         'programa de profundización § Versión 22.5 y libreta mágica'],
         ['', 'Situación de vulnerabilidad socioeducativa',
-         'los materiales, en el aula, y el tiempo de tarea, en el centro, con refuerzo de lectura § Libreta mágica; '
-         'Decreto 103/2026, de 17 de junio'],
+         'los materiales, en el aula, y el tiempo de tarea, en el centro, con refuerzo de lectura (8.2) § Libreta '
+         'mágica; Decreto 103/2026, de 17 de junio'],
         ['', 'Condiciones personales o de historia escolar',
-         'tareas graduadas y tutoría entre iguales § Libreta mágica, para el desfase curricular'],
+         'tareas graduadas y tutoría entre iguales (8.2) § Libreta mágica, para el desfase curricular'],
     ],
-    'fondos': [_AYE] * 3 + [_REP] * 7 + [_AYE] * 2 + [_COM] * 3,
-    'combinar': [(0, 2, 0), (3, 5, 0), (6, 7, 0), (12, 14, 0)],
+    'fondos': [_AYE] * 10 + [_REP, _REP, _AYE, _COM, _COM, _COM],
+    'fondo_celda': {(10, 0): _GRIS},
+    'combinar': [(0, 1, 0), (2, 6, 0), (7, 9, 0), (10, 15, 0)],
     'juntar': True,
 }
 
@@ -649,12 +655,16 @@ DIVERSIDAD = {
     'titulo': '4.2.4. Atención a la diversidad',
     'epigrafe': '4.2.4. ATENCIÓN A LA DIVERSIDAD',
     'reglas': [
-        'Fija en todos los supuestos: solo cambian los dos ejemplos del DUA, el programa de refuerzo y los programas '
-        'específicos.',
-        'Aquí, solo dos ejemplos del DUA, uno por cada estudiante con NEAE. Las opciones para todo el grupo ya están en '
-        'la secuencia.',
-        'LOMLOE, NEAE y DUA ya se han definido antes. Pedagogía Terapéutica, Audición y Lenguaje y el Equipo de '
-        'Orientación Educativa, con su nombre completo.',
+        'Sota, caballo y rey: siempre lo mismo. Solo cambian el ejemplo de cada estudiante con NEAE, el área de los '
+        'programas y los ámbitos de los programas específicos.',
+        'El DUA para todo el grupo ya está en la secuencia. Aquí, un ejemplo fijo por estudiante con NEAE, según su '
+        'NEAE: modelado, pautas o segmentación de actividades.',
+        'Medidas generales, siempre las tres y no más: tutoría entre iguales, un segundo profesor o profesora en el aula '
+        'y metodologías activas. Programas: de refuerzo y de profundización, en el área del supuesto. Medidas '
+        'específicas: programas específicos, que el profesorado de Pedagogía Terapéutica y de Audición y Lenguaje '
+        'trabaja por ámbitos.',
+        'LOMLOE, NEAE, TDAH y DUA ya se han definido antes. Pedagogía Terapéutica y Audición y Lenguaje, con su nombre '
+        'completo.',
     ],
     'cuerpo': [
         ('plantilla', 'Siempre · párrafo 1: la ley y el DUA',
@@ -662,63 +672,58 @@ DIVERSIDAD = {
          'diferente alcance el máximo desarrollo de sus capacidades, y en su artículo 4.3 dispone que las medidas se '
          'rijan por los principios del DUA. Siguiendo su versión 3.0 (CAST, 2024), todo el grupo cuenta con las mismas '
          'opciones, ya presentes en la secuencia.'),
-        ('plantilla', 'Siempre · párrafo 2: un ejemplo del DUA para cada estudiante con NEAE',
-         'Además, para cada estudiante con NEAE se concreta un ejemplo. Para Mario, conforme al principio de '
-         'representación y a la pauta 2.2, «respaldar decodificación de textos, notaciones matemáticas y símbolos», '
-         '[1|qué se hace]. Para Lucía, conforme al principio de acción y expresión y a la pauta 6.3, «organizar la '
-         'información y los recursos», [2|qué se hace].'),
-        ('hueco', 1, 'Mario (dislexia), pauta 2.2: escuchar antes lo que se lee'),
+        ('plantilla', 'Siempre · párrafo 2: un ejemplo fijo para cada estudiante con NEAE',
+         'Además, para cada estudiante con NEAE se concreta un ejemplo. Para Mario, con dislexia, conforme al principio '
+         'de acción y expresión y a la pauta 5.3, «desarrollar fluidez con apoyo gradual para la práctica y el '
+         'desempeño», se emplea el modelado: [1|qué se hace]. Para Lucía, con TDAH, conforme al mismo principio y a la '
+         'pauta 6.3, «organizar la información y los recursos», se emplea la segmentación de actividades: '
+         '[2|qué se hace].'),
+        ('hueco', 1, 'Mario (dislexia), modelado: la docente lee antes, como modelo'),
         ('bloques', [
             ('todos', [
-                ('1', 'los textos se escuchan antes con el Lector inmersivo. § En todos tus supuestos'),
-                ('C', '…y su texto o su ficha se apoya en pictogramas o en palabras clave. § Temas 1, 15 y 17'),
-                ('p', 'En el tema 1, intercambiados: Lucía tiene dislexia (pauta 2.2) y Mario, TDAH (pauta 6.3). Si el '
-                      'enunciado impone otro perfil, su pauta y su ejemplo están en la tabla del final.'),
+                ('1', 'la docente lee antes en voz alta [el texto], como modelo, y Mario lo vuelve a escuchar con el '
+                      'Lector inmersivo antes de leerlo él. § Libreta mágica: «lectura previa o en voz alta»; el Lector '
+                      'inmersivo, en todos tus supuestos'),
+                ('p', 'En el tema 1, intercambiados: Lucía tiene dislexia y Mario, TDAH. Si el enunciado impone otro '
+                      'perfil, su ejemplo fijo y su pauta están en la tabla del final.'),
             ]),
             ('general', [
-                ('p', 'Así lo escribiste en tus supuestos:', [
-                    'la información sobre el aparato locomotor y los modelos de ficha se escuchan con el Lector '
-                    'inmersivo, y su ficha se apoya en pictogramas § Tema 1, para Lucía',
-                    'los reglamentos que se analizan y el de su equipo se escuchan con el Lector inmersivo, y la tabla '
-                    'de resultados se apoya en símbolos § Tema 2',
-                    'las respuestas de la IA y las biografías se escuchan con el Lector inmersivo § Tema 6',
+                ('p', 'El texto que se lee antes como modelo, en tus supuestos:', [
+                    'la información sobre el aparato locomotor y los modelos de ficha § Tema 1, para Lucía',
+                    'los reglamentos que se analizan y el de su equipo § Tema 2',
+                    'las respuestas de la IA y las biografías § Tema 6',
                 ]),
             ]),
             ('lengua', [
-                ('p', 'Así lo escribiste en tus supuestos:', [
-                    'las leyendas originales se escuchan antes con el Lector inmersivo, y el glosario con pictogramas le '
-                    'sirve también de apoyo § Tema 14',
-                    'los textos fotografiados y los modelos de cada género se escuchan con el Lector inmersivo, y su '
-                    'lista de control incluye pictogramas § Tema 15',
-                    'el libro que elige y el cuento de su equipo se escuchan antes en audio o con el Lector inmersivo '
-                    '§ Tema 16',
-                    'la citación, la guía de escucha y las pruebas escritas se escuchan con el Lector inmersivo, y su '
-                    'alegato se apoya en palabras clave y pictogramas § Tema 17',
-                    'cada capítulo se escucha antes con el Lector inmersivo § Tema 18',
+                ('p', 'El texto que se lee antes como modelo, en tus supuestos:', [
+                    'las leyendas originales § Tema 14',
+                    'los textos fotografiados y los modelos de cada género § Tema 15',
+                    'el libro que elige y el cuento de su equipo § Tema 16',
+                    'la citación, la guía de escucha y las pruebas escritas § Tema 17',
+                    'cada capítulo § Tema 18',
                 ]),
             ]),
             ('mates', [
-                ('D', 'el material manipulativo apoya la notación matemática, como las regletas o los bloques de base '
-                      '10. § Tu libreta definitiva, consideración 2.2'),
+                ('D', 'la docente lee antes en voz alta el enunciado de cada problema, como modelo, con un ritmo y una '
+                      'entonación facilitadora. § Instrucciones de 18 de junio de 2024, cuarta, b): «leer adecuadamente '
+                      'los enunciados con un ritmo y una entonación facilitadora»'),
             ]),
         ]),
-        ('hueco', 2, 'Lucía (TDAH), pauta 6.3: la agenda visual'),
+        ('hueco', 2, 'Lucía (TDAH), segmentación de actividades: pasos cortos y numerados'),
         ('bloques', [
             ('todos', [
-                ('1', 'cada sesión se presenta en una agenda visual de pasos numerados, con un temporizador. § En todos '
-                      'tus supuestos'),
-                ('C', '…y asume un rol que la mantiene activa, como guía del calentamiento o ujier que llama a cada '
-                      'testigo. § Temas 1 y 17'),
-                ('C', '…y su rol en el equipo se recoge en una tarjeta. § Tema 2'),
+                ('1', 'cada sesión se divide en pasos cortos y numerados, que se presentan en una agenda visual con un '
+                      'temporizador. § Tus supuestos; manual: «tareas breves y segmentadas»; libreta mágica: «tareas '
+                      'fragmentadas con pasos numerados»'),
             ]),
             ('general', [
-                ('p', 'Qué se presenta en la agenda, en tus supuestos:', [
+                ('p', 'Qué se divide en pasos, en tus supuestos:', [
                     'cada sesión § Temas 1 y 2; en el 1, para Mario',
                     'cada tarea § Tema 6',
                 ], True),
             ]),
             ('lengua', [
-                ('p', 'Qué se presenta en la agenda, en tus supuestos:', [
+                ('p', 'Qué se divide en pasos, en tus supuestos:', [
                     'cada sesión, y en especial la rotación de los grupos interactivos § Tema 14',
                     'cada taller § Tema 15',
                     'el montaje de la feria § Tema 16',
@@ -727,53 +732,182 @@ DIVERSIDAD = {
                 ]),
             ]),
             ('mates', [
-                ('D', 'la plantilla de resolución de problemas, con las preguntas en orden y los datos organizados, que '
-                      '«encaja con la consideración 6.3». § Tu libreta definitiva (Instrucciones de 18 de junio de 2024, '
-                      'letra b)'),
+                ('D', 'el enunciado de cada problema se fragmenta en sus partes y se diferencian sus preguntas. '
+                      '§ Instrucciones de 18 de junio de 2024, cuarta, b): «fragmentando las partes del enunciado, '
+                      'diferenciando las preguntas del mismo»'),
             ]),
         ]),
         ('plantilla', 'Siempre · párrafo 3: las medidas del capítulo IV',
          'En cuanto a las medidas, el capítulo IV de la Orden de 30 de mayo de 2023 distingue medidas generales, '
-         'programas y medidas específicas. Se aplican medidas generales del artículo 27, como el apoyo de un segundo '
-         'docente en el aula, la tutoría entre iguales y los agrupamientos heterogéneos, y un programa de refuerzo del '
-         'aprendizaje de [3|área] (artículo 29) para el alumnado con dificultades en [aspecto]. Asimismo, las medidas '
-         'específicas del artículo 33, recogidas en el informe de evaluación psicopedagógica, se concretan en el apoyo '
-         'dentro del aula del profesorado de Pedagogía Terapéutica y de Audición y Lenguaje y en programas específicos, '
-         'de conciencia fonológica y lectura para Mario y de atención y autocontrol para Lucía, cuyo seguimiento se '
-         'acuerda con el Equipo de Orientación Educativa.'),
-        ('hueco', 3, 'Programa de refuerzo: el área y la dificultad del grupo'),
+         'programas y medidas específicas. Como medidas generales del artículo 27, Mario y Lucía cuentan con la tutoría '
+         'entre iguales, el apoyo de un segundo profesor o profesora en el aula y metodologías activas. Respecto a los '
+         'programas, se desarrollan programas de refuerzo del aprendizaje y de profundización (artículos 29 y 30) en el '
+         'área de [3|área del supuesto]. Por último, como medida específica del artículo 33, se aplican programas '
+         'específicos, que el profesorado de Pedagogía Terapéutica y de Audición y Lenguaje trabaja por ámbitos: '
+         '[4|ámbitos].'),
+        ('hueco', 3, 'Los programas, en el área del supuesto § Normalmente se usa el de refuerzo, pero se ponen los dos'),
         ('bloques', [
             ('todos', [
-                ('1', 'Lengua Castellana y Literatura, para el alumnado con dificultades en la expresión escrita. '
-                      '§ Temas 1, 2, 6 y 15'),
+                ('1', 'El área eje del supuesto, la del 4.2.1. § Orden de 30 de mayo de 2023, artículo 28.4: se '
+                      'desarrollan en el horario de las áreas objeto de refuerzo o de profundización'),
+            ]),
+            ('general', [
+                ('p', 'En tus supuestos:', [
+                    'Lengua Castellana y Literatura § Temas 2 y 6',
+                    'el área eje es Educación Física, y tu supuesto puso el refuerzo en Lengua Castellana y Literatura '
+                    '§ Tema 1',
+                ]),
             ]),
             ('lengua', [
-                ('p', 'Según la debilidad del grupo:', [
-                    'la comprensión lectora § Tema 14',
-                    'la lectura expresiva § Tema 16',
-                    'la expresión oral § Tema 17',
-                    'la fluidez lectora § Tema 18',
-                ], True),
+                ('p', 'En tus supuestos:', [
+                    'Lengua Castellana y Literatura § Temas 14 a 18',
+                ]),
             ]),
             ('mates', [
-                ('C', 'Matemáticas, para el alumnado con dificultades en la resolución de problemas. § Tu programación: '
-                      'con la comprensión lectora, las dos dificultades del grupo'),
+                ('D', 'Matemáticas. § Tu programación, figura 24: programa de refuerzo del aprendizaje de Lengua y de '
+                      'Matemáticas'),
             ]),
         ]),
-        ('texto', 'Los tipos de NEAE son los nueve del artículo 71.2 de la LOMLOE y los que añade el dosier de Diego del '
-                  'manual: trastorno del espectro autista, discapacidad auditiva, motora e intelectual y trastorno del '
-                  'habla. En la tabla van ordenados por pauta, de modo que una misma pauta te sirve para varios. La '
-                  'relación de cada tipo con su pauta es una propuesta mía, salvo la discapacidad motora (4.2), que es '
-                  'de tu libreta definitiva; los ejemplos salen de tus supuestos, tu programación, tu libreta '
-                  'definitiva, la libreta mágica y la versión 22.5.'),
+        ('hueco', 4, 'Los ámbitos de los programas específicos'),
+        ('bloques', [
+            ('todos', [
+                ('1', 'el de la conciencia fonológica y la lectura, con Mario, y el de la atención y el autocontrol, con '
+                      'Lucía. § Tus supuestos; tu programación, figura 24: «Programa específico de atención y '
+                      'autocontrol»'),
+                ('C', 'Otros ámbitos: la atención, el lenguaje y las habilidades sociales. § Libreta mágica, artículo '
+                      '33.3 d)'),
+            ]),
+        ]),
+        ('texto', 'Los tres ejemplos fijos son los que dio el maestro: modelado, pautas y segmentación de actividades. '
+                  'Los tres caen en el principio de acción y expresión, y con dos pautas los tienes: el modelado, con la '
+                  '5.3, que sugiere «modelos diferenciados para emular», y las pautas y la segmentación, con la 6.3, '
+                  'que sugiere «organizadores gráficos y plantillas» y «listas de verificación y guías». La 6.3 es la '
+                  'que ya llevaba la agenda visual de Lucía en tus supuestos. La relación de cada ejemplo con su pauta '
+                  'y la de cada tipo de NEAE con su ejemplo son una propuesta mía; las estrategias salen de tus '
+                  'supuestos, tu programación, tu libreta definitiva, la libreta mágica, el manual y la versión 22.5.'),
         ('tabla', NEAE),
-        ('texto', 'Colores: azul, acción y expresión; morado, representación; verde, compromiso. Con dos pautas cubres '
-                  'casi todos los casos: la 6.3, para quien necesita orden y anticipación (trastorno por déficit de '
-                  'atención e hiperactividad, trastorno del espectro autista y discapacidad intelectual), y la 2.2, '
-                  'para quien encuentra barreras en el texto o en los números (dislexia, discalculia y trastornos del '
-                  'lenguaje). Y la 8.2, que ya está en tu secuencia, sirve a la vez para las altas capacidades, la '
-                  'vulnerabilidad y la historia escolar.'),
+        ('texto', 'Colores: azul, acción y expresión; morado, representación; verde, compromiso; en gris, los tipos sin '
+                  'ejemplo fijo. Con los tres ejemplos fijos cubres diez tipos de NEAE. Los que quedan, la discapacidad '
+                  'visual y la motora, se resuelven con su pauta y una adaptación de acceso, y las altas capacidades, la '
+                  'vulnerabilidad y la historia escolar, con la 8.2, que ya está en tu secuencia.'),
     ],
 }
 
-APARTADOS = [SECUENCIA, DIVERSIDAD]
+# ================================================================================================= 4.2.5
+EVALUACION = {
+    'titulo': '4.2.5. Evaluación',
+    'epigrafe': '4.2.5. EVALUACIÓN',
+    'reglas': [
+        'Dos párrafos, siempre los mismos: el primero, la evaluación del alumnado y la calificación; el segundo, la de '
+        'las medidas de atención a la diversidad y la de la práctica docente, que se evalúan igual.',
+        'Los criterios, los mismos del 4.2.1. El ejemplo de evidencia, uno de los de tu secuencia, y la técnica y el '
+        'instrumento, de tu programación.',
+        'Para calificar, siempre la rúbrica del criterio en el cuaderno de clase de Séneca.',
+    ],
+    'cuerpo': [
+        ('plantilla', 'Siempre · párrafo 1: la evaluación del alumnado y la calificación',
+         'Conforme al artículo 9.1 de la Orden de 30 de mayo de 2023, los criterios de evaluación son el referente de la '
+         'evaluación, en este caso, [1|los criterios del 4.2.1], y se llevan a cabo tres evaluaciones: la del '
+         'alumnado, la de las medidas de atención a la diversidad y la de la práctica docente. Por un lado, en la '
+         'evaluación del alumnado se diferencian la técnica, que es el procedimiento con el que se recoge la '
+         'información; el instrumento, la herramienta que la registra; y la evidencia, el ejercicio o el producto que '
+         'muestra el aprendizaje. Por ejemplo, en la [2|fase], [el ejercicio] es la evidencia del criterio [código], '
+         'que se recoge mediante [3|la técnica] con [el instrumento]. Por otro lado, para la calificación se aplica a '
+         '[4|la evidencia final] la rúbrica del criterio del cuaderno de clase de Séneca.'),
+        ('hueco', 1, 'Los criterios, los mismos del 4.2.1'),
+        ('bloques', [
+            ('todos', [
+                ('1', 'los criterios [códigos] de [área], los mismos del 4.2.1. § Libreta mágica: «¿Coinciden los '
+                      'criterios de 4.2.1 y 4.2.5?»'),
+            ]),
+        ]),
+        ('hueco', 2, 'El ejemplo, de tu secuencia: la fase, el ejercicio y el criterio'),
+        ('bloques', [
+            ('todos', [
+                ('1', 'Una de las evidencias que escribiste en la secuencia (hueco 6 del 4.2.3).'),
+            ]),
+            ('general', [
+                ('p', 'En tus supuestos:', [
+                    'en la estructuración, la ficha del juego adaptado, con los pasos y los beneficios para la salud, '
+                    'del criterio 1.1.a de Educación Física § Tema 1',
+                    'en la estructuración, el reglamento del juego, del criterio 5.1.a de Lengua § Tema 2',
+                    'en la exploración, decidir si cada respuesta de la IA es un dato o un bulo, del criterio 6.1.a de '
+                    'Lengua § Tema 6',
+                ]),
+            ]),
+            ('lengua', [
+                ('p', 'En tus supuestos:', [
+                    'en la exploración, el resumen en viñetas de la leyenda de su equipo, del criterio 4.1.a § Tema 14',
+                    'en la estructuración, el texto de su género, del criterio 5.1.a § Tema 15',
+                    'en la exploración, el libro que escoge para su tiempo libre, del criterio 7.1.a § Tema 16',
+                    'en la conclusión, el alegato final en el salón de plenos, del criterio 3.1.a § Tema 17',
+                    'en la exploración, la tertulia, del criterio 4.1.a § Tema 18',
+                ]),
+            ]),
+        ]),
+        ('hueco', 3, 'La técnica y el instrumento, de tu programación (figura 27)'),
+        ('bloques', [
+            ('todos', [
+                ('1', 'el análisis de producciones, con una rúbrica de un solo punto, como la del romance antes de '
+                      'difundirlo. § Tu programación, figura 27 (UDP 6)'),
+                ('C', 'la observación sistemática, con una lista de cotejo, como la de las reglas del simulador antes de '
+                      'programarlas, una escala de valoración o el diario de clase. § Figura 27 (UDP 4)'),
+                ('C', 'la coevaluación, con una rúbrica de un solo punto y «te regalo, te pido prestado» o una lista de '
+                      'cotejo, como en la lectura expresiva de la leyenda. § Figura 27 (UDP 1)'),
+                ('C', 'las preguntas e intercambios orales y escritos, con el KPSI, el Q-sort, el ticket de salida o el '
+                      'semáforo, como el Q-sort sobre el trabajo de las mujeres. § Figura 27 (UDP 8)'),
+                ('C', 'la autoevaluación, con la escala de autovaloración, la escalera de la metacognición o el grimorio '
+                      'como portfolio, como los hechizos del grimorio al cerrar cada misión. § Figura 27 (UDP 1 a 12)'),
+            ]),
+        ]),
+        ('hueco', 4, 'La evidencia final, que se califica'),
+        ('bloques', [
+            ('todos', [
+                ('1', 'el producto final, en la conclusión y difusión. § Tu programación, 7.1.3: «Cada criterio se '
+                      'califica aplicando su instrumento a la evidencia final, normalmente el producto de la misión»'),
+                ('C', '…con la escala del artículo 12 de la Orden: insuficiente, de 1 a 4; suficiente, 5; bien, 6; '
+                      'notable, 7 u 8; y sobresaliente, 9 o 10. § Tu programación, «Ejemplo de calificación» de las UDP'),
+                ('C', '…con un ejemplo de nivel, como en tu programación: «En NT, por ejemplo, identifica con la clave la '
+                      'mayoría de los árboles y los describe con apoyo puntual». § UDP 1'),
+            ]),
+            ('lengua', [
+                ('p', 'Así califica tu programación, con la evidencia final del criterio:', [
+                    '3.1.a, su parte del reportaje (ejercicio 5.1) § UDP 2',
+                    '3.3.a, el romance de la campaña (ejercicio 6.1) § UDP 6',
+                    '10.1.a, el vídeo (ejercicio 6.2) § UDP 8',
+                    '8.2.a, los audiocuentos (ejercicio 6.1) § UDP 10',
+                ]),
+            ]),
+            ('mates', [
+                ('D', '6.2.a, con la gráfica (ejercicio 5.4) como evidencia final. § Tu programación, UDP 9'),
+            ]),
+            ('como', [
+                ('D', '5.1.a, con la guía (ejercicio 6.1) como evidencia final, o 6.1.a, con el recetario (ejercicio '
+                      '6.1). § Tu programación, UDP 1 y 5'),
+            ]),
+        ]),
+        ('plantilla', 'Siempre · párrafo 2: las medidas de atención a la diversidad y la práctica docente',
+         'Las medidas de atención a la diversidad y la práctica docente (artículo 10.7 de la misma Orden) se evalúan de '
+         'la misma manera: la técnica es la observación; los instrumentos, la lista de cotejo y la escala de '
+         'observación; y las evidencias, el diario docente y el propio desarrollo de la atención a la diversidad. Como '
+         'agentes, intervienen [5|agentes].'),
+        ('hueco', 5, 'Agentes'),
+        ('bloques', [
+            ('todos', [
+                ('1', 'la tutora, que se autoevalúa, y el profesorado de Pedagogía Terapéutica y de Audición y Lenguaje, '
+                      'con quien comparte el diario. § Tu programación, 7.1.5 y fila 10 de las UDP'),
+                ('C', '…y el alumnado, que al cerrar la situación valora las actividades, el trabajo en equipo y el papel '
+                      'de la docente. § Tu programación, 7.1.5'),
+                ('C', '…y las familias, con un cuestionario. § Tu programación, fila 10 de las UDP'),
+                ('C', '…y el equipo docente. § Libreta mágica: «el docente, el alumnado (cuestionario breve), el equipo '
+                      'docente y, en su caso, las familias»'),
+            ]),
+        ]),
+        ('texto', 'Las definiciones de técnica, instrumento y evidencia son las de tu programación (7.1.2). En el segundo '
+                  'párrafo, «escala de observación» es el nombre de la Orden (artículo 10.4); tu programación la llama '
+                  '«escala de valoración». Las técnicas y los instrumentos de tu programación, con su ejemplo, están en '
+                  'la tabla del 4.2.3.'),
+    ],
+}
+
+APARTADOS = [SECUENCIA, DIVERSIDAD, EVALUACION]

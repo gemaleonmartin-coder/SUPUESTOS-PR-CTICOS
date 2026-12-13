@@ -3,7 +3,7 @@
 
 Archivo nuevo: las versiones anteriores, sus scripts y los documentos originales no se tocan.
 El contenido está en plantillas_v24_c1.py (normativa, 1, 2 y 3), plantillas_v24_c2.py (4.1 y 4.2),
-plantillas_v24_c3.py (4.2.1 y 4.2.2) y plantillas_v24_c4.py (4.2.3 y 4.2.4).
+plantillas_v24_c3.py (4.2.1 y 4.2.2) y plantillas_v24_c4.py (4.2.3, 4.2.4 y 4.2.5).
 
 Formato pedido:
 - Times New Roman 14 en todo el documento e interlineado 1,15.
@@ -34,7 +34,7 @@ import plantillas_v24_c1 as C1  # noqa: E402
 import plantillas_v24_c2 as C2  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24_4.docx')
+SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24_5.docx')
 FUENTE, TAM = 'Times New Roman', 14
 FUENTE_TITULO, TAM_TITULO = 'Times New Roman', 30          # títulos de cada epígrafe del supuesto
 ANCHO_V, ANCHO_H = 17.0, 25.7          # ancho útil en cm, vertical y horizontal (márgenes de 2 cm)
@@ -489,7 +489,7 @@ class Hoja:
         run(p, 'Plantillas por importancia', b=True, tam=30, color=OSCURO)
         p = self.par()
         formato(p, despues=30, jc='c')
-        run(p, 'Versión 24.4 · 10 de diciembre de 2026', i=True, color='444444')
+        run(p, 'Versión 24.5 · 13 de diciembre de 2026', i=True, color='444444')
         c = self.caja(None, 'FAFAFA', borde='BFBFBF')
         p = self.par(c)
         formato(p, despues=4)
@@ -575,7 +575,7 @@ def construye(paginas=None):
     h.normativa(C1.NORMATIVA)
     for a in APARTADOS:
         h.apartado(a)
-    h.doc.core_properties.title = 'Plantillas por importancia, versión 24.4'
+    h.doc.core_properties.title = 'Plantillas por importancia, versión 24.5'
     h.doc.core_properties.author = ''
     h.doc.save(SALIDA)
 
