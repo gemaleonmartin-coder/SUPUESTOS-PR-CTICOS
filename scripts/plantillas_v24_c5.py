@@ -92,13 +92,13 @@ CONCLUSION = {
                       'párrafo 3'),
             ]),
             ('general', [
-                ('p', 'En tus supuestos, con las palabras clave en negrita:', RESPUESTAS_GENERAL),
+                ('p', 'Propuesta con tus supuestos, con las palabras clave en negrita:', RESPUESTAS_GENERAL),
                 ('p', 'Si el enunciado nombra alumnado concreto, como en el tema 1, se añade tras «todo el grupo»: «…, '
                       'también del alumno con necesidades educativas especiales y de la alumna con dificultades '
                       'específicas del aprendizaje».'),
             ]),
             ('lengua', [
-                ('p', 'En tus supuestos, con las palabras clave en negrita:', RESPUESTAS_LENGUA),
+                ('p', 'Propuesta con tus supuestos, con las palabras clave en negrita:', RESPUESTAS_LENGUA),
             ]),
         ]),
         ('hueco', 2, 'La coordinación docente, la del 4.1'),
@@ -220,7 +220,7 @@ CONCLUSION = {
                       'compartido que [lo que da al alumnado]». § Tema 3'),
             ]),
             ('general', [
-                ('p', 'En tus supuestos:', [
+                ('p', 'Propuesta con tus supuestos:', [
                     'la infancia de hoy puede volver a jugar como jugaban sus abuelos y, además, hacerlo junto a ellos '
                     '§ Tema 1: «¿Juega hoy la infancia como jugaban sus abuelos?»',
                     'un juego en el que nadie pierde sí acerca a esa meta, porque enseña que se gana o se pierde '
@@ -231,7 +231,7 @@ CONCLUSION = {
                 ]),
             ]),
             ('lengua', [
-                ('p', 'En tus supuestos (las preguntas están en la introducción):', [
+                ('p', 'Propuesta con tus supuestos (las preguntas están en la introducción):', [
                     'cuando el vestido del lenguaje no le sirve a todo el mundo, la escuela puede ajustarlo § Tema 14',
                     'el lenguaje, como todo vestido, se ajusta a cada ocasión, y el alumnado ha aprendido a ajustarlo '
                     'en cada texto del mercadillo § Tema 15',
@@ -254,7 +254,7 @@ CONCLUSION = {
                       '[acción] empieza a abrir puertas que nadie podrá cerrarle». § Tema 15'),
             ]),
             ('general', [
-                ('p', 'En tus supuestos:', [
+                ('p', 'Propuesta con tus supuestos (las acciones son de tu secuencia):', [
                     'Cada estudiante que entrevista a sus abuelos, adapta un juego a los mayores o lo dirige como '
                     'monitor en el patio descubre que moverse es también una forma de cuidar a los demás. § Tema 1',
                     'Cada estudiante que redacta una regla, la ensaya en pareja o la explica a las familias aprende a '
@@ -264,7 +264,7 @@ CONCLUSION = {
                 ]),
             ]),
             ('lengua', [
-                ('p', 'En tus supuestos:', [
+                ('p', 'Propuesta con tus supuestos (las acciones son de tu secuencia):', [
                     'Cada estudiante que adapta una leyenda, la lee a un niño o una niña de segundo o le pone voz '
                     'ensancha su mundo y el de los demás. § Tema 14',
                     'Cada estudiante que caza los textos de su calle, escribe la etiqueta de un objeto o lanza un '
@@ -294,7 +294,7 @@ CONCLUSION = {
                       '§ Libreta mágica; la libreta del año pasado cerraba también la exposición rescatando una cita'),
             ]),
             ('general', [
-                ('p', 'En tus supuestos, con lo que la escuela ha de hacer:', [
+                ('p', 'Propuesta con tus supuestos (la frase, la de tu introducción):', [
                     'partir de las posibilidades reales de cada estudiante, convencida, como Jean-Jacques Rousseau, de '
                     'que «la infancia tiene maneras de ver, de pensar y de sentir que le son propias; nada hay menos '
                     'sensato que querer sustituirlas por las nuestras» § Tema 1',
@@ -305,7 +305,7 @@ CONCLUSION = {
                 ]),
             ]),
             ('lengua', [
-                ('p', 'En tus supuestos, con lo que la escuela ha de hacer:', [
+                ('p', 'Propuesta con tus supuestos (la frase, la de tu introducción):', [
                     'garantizar el derecho de todos los niños y niñas a entender lo que leen, convencida, como Samuel '
                     'Johnson, de que «el lenguaje es el vestido del pensamiento» § Tema 14',
                     'enseñar a escoger las palabras de cada ocasión, convencida, como Samuel Johnson, de que «el '
@@ -323,7 +323,7 @@ CONCLUSION = {
                       '§ Tema 12, si es la frase de tu introducción'),
             ]),
         ]),
-        ('sub', 'Así queda entera: un ejemplo de cada bloque, de unas 265 palabras'),
+        ('sub', 'Así queda entera: propuesta con tus supuestos 2 y 14, de unas 265 palabras'),
         ('bloques', [
             ('general', [
                 ('h', None, 'Tema 2 · «Aquí nadie pierde»'),
