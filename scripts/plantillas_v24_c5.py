@@ -1,11 +1,13 @@
-"""Plantillas v24 (versión 24.6): 5. Conclusión.
+"""Plantillas v24 (versión 24.7): 5. Conclusión.
 
 La conclusión sigue la narrativa de la conclusión de los temas 2, 3, 6, 14 y 15: tres párrafos, el primero con la
-síntesis, el segundo con el principio que la respalda y el tercero, «En definitiva», con el valor y una frase célebre.
+síntesis, el segundo con un autor de tus temas y otra norma, como el de tu tema 2 (Fullan y el artículo 1 de la LOE), y
+el tercero, «En definitiva», con el valor y una frase célebre. Sin «Así», sin Objetivos de Desarrollo Sostenible (ya
+están en el 4.2) y sin principios pedagógicos (van en la metodología).
 Del supuesto toma lo que pide la libreta mágica (7.12, la lista de comprobación y la tabla de errores): la respuesta al
-enunciado con sus palabras clave, el título, los dos niveles, la inclusión y la evaluación, sin ideas, normas ni autores
-nuevos. Por eso la frase del cierre es la de la introducción: cierre en círculo, como el «termina donde empezó» del
-tema 15 y el «cierre circular» de la libreta mágica.
+enunciado con sus palabras clave, el título, los dos niveles, la inclusión y la evaluación; nada nuevo salvo el autor y
+la norma del párrafo 2. La frase del cierre es la de la introducción: cierre en círculo, como el «termina donde empezó»
+del tema 15 y el «cierre circular» de la libreta mágica.
 Los ejemplos salen del texto de los ocho supuestos (temas 1, 2, 6 y 14 a 18).
 """
 
@@ -17,7 +19,7 @@ RESPUESTAS_GENERAL = [
     'situación de aprendizaje integrada, en la frase siguiente',
     'la escuela puede **no dar la espalda a la inteligencia artificial** y, a la vez, enseñar un **uso adecuado de '
     'internet**, si el alumnado **entrevista con ella a personajes históricos** y contrasta sus respuestas con '
-    '**técnicas cooperativas** § Tema 6; el Objetivo de Desarrollo Sostenible 5, en el párrafo 2',
+    '**técnicas cooperativas** § Tema 6',
 ]
 
 RESPUESTAS_LENGUA = [
@@ -34,7 +36,7 @@ RESPUESTAS_LENGUA = [
 ]
 
 DE_DONDE = {
-    'titulo': 'De dónde sale cada pieza: nada es nuevo',
+    'titulo': 'De dónde sale cada pieza: de tus apartados y de tus temas',
     'cab': ['Párrafo', 'Pieza', 'Dónde ya está escrita'],
     'anchos': [2.5, 6.5, 8.0],
     'negrita_col0': True,
@@ -47,8 +49,10 @@ DE_DONDE = {
         ['', 'Las medidas para todo el grupo', '4.2.4'],
         ['', 'La evaluación formativa referida a criterios', '4.2.5'],
         ['', 'Lo que se lleva el alumnado', 'La libreta mágica («Valor») o la conclusión de tus temas 2, 3, 6 y 15'],
-        ['2', 'El principio pedagógico', '4.2.2, párrafo 1, sin repetir el artículo'],
-        ['', 'El Objetivo de Desarrollo Sostenible', '4.2, párrafo 2'],
+        ['2', 'El autor y su idea', 'Tus temas: la conclusión del tema 2 (Fullan), el tema 3 o el tema 15; no el '
+                                    'de tu marco, para no repetirlo'],
+        ['', 'La norma', 'Tus temas: el artículo 1 de la LOE (tema 2) o el Plan de Fomento de la Lectura (tema 15); '
+                         'distinta de la de tu introducción'],
         ['3', 'La respuesta a la pregunta', 'La pregunta retórica de la introducción (párrafo 1)'],
         ['', 'Las tres acciones de cada estudiante', '4.2.3, la secuencia'],
         ['', 'La frase final y su autor', 'La introducción (párrafo 1)'],
@@ -61,9 +65,13 @@ CONCLUSION = {
     'titulo': '5. Conclusión',
     'epigrafe': '5. CONCLUSIÓN',
     'reglas': [
-        'Tres párrafos, como la conclusión de tus temas: la respuesta al supuesto con la síntesis; el principio que la '
-        'respalda; y, con «En definitiva», el valor y el cierre en círculo con la frase de la introducción.',
-        'Nada nuevo: ni ideas, ni normas, ni autores. Cada pieza ya está escrita en otro apartado (tabla del final).',
+        'Tres párrafos, como la conclusión de tus temas: la respuesta al supuesto con la síntesis; un autor de tus '
+        'temas y otra norma que la respaldan; y, con «En definitiva», el valor y el cierre en círculo con la frase de la '
+        'introducción.',
+        'Nada nuevo salvo el autor y la norma del párrafo 2, que salen de tus temas. Lo demás ya está escrito en otro '
+        'apartado (tabla del final).',
+        'Ni «Así», ni Objetivos de Desarrollo Sostenible, que ya van en el 4.2, ni principios pedagógicos, que van en la '
+        'metodología.',
         'Obligatorio: las palabras clave del enunciado (si enumera tareas, todas), el título de la situación de '
         'aprendizaje, los dos niveles, la inclusión y la evaluación. § Libreta mágica',
         'Impersonal y sin repetir el índice: se resume lo que se hace, no los epígrafes. § Libreta mágica',
@@ -76,8 +84,8 @@ CONCLUSION = {
          'propuesta combina, a nivel de centro, la coordinación docente en torno a [2|lo que acordó el Equipo Técnico '
          'de Coordinación Pedagógica en el 4.1] y, a nivel de aula, la situación de aprendizaje «[título]», en la que '
          'el alumnado de [curso] [lo que hace y su producto] mediante [la metodología del 4.2.2], con medidas que '
-         'garantizan la participación de todo el grupo y una evaluación formativa referida a criterios. Así, el '
-         'alumnado [3|lo que se lleva].'),
+         'garantizan la participación de todo el grupo y una evaluación formativa referida a criterios. De este modo, '
+         'el alumnado [3|lo que se lleva].'),
         ('hueco', 1, 'La respuesta al enunciado, con sus palabras clave'),
         ('bloques', [
             ('todos', [
@@ -145,62 +153,45 @@ CONCLUSION = {
                       'las áreas, la participación crítica en la sociedad y la igualdad de oportunidades»'),
             ]),
         ]),
-        ('plantilla', 'Párrafo 2 · El principio que la respalda',
-         'Esta respuesta no es solo una opción didáctica, sino un principio pedagógico de la etapa: [4|el principio del '
-         '4.2.2 más ligado al enunciado]. Con ello, [lo que trabaja la propuesta, o «su enseñanza»] se convierte en una '
-         'responsabilidad compartida por todo el centro, en coherencia con el Objetivo de Desarrollo Sostenible [5|el '
-         'del 4.2].'),
-        ('hueco', 4, 'El principio pedagógico del 4.2.2, sin repetir el artículo'),
+        ('plantilla', 'Párrafo 2 · Un autor de tus temas y otra norma',
+         'Este planteamiento responde a [4|un autor de tus temas y su idea]. A su vez, [5|lo que hace la propuesta, '
+         'como pide una norma distinta de la de la introducción].'),
+        ('hueco', 4, 'Un autor de tus temas, con su idea'),
         ('bloques', [
             ('todos', [
-                ('1', 'Uno de los tres de la plantilla del 4.2.2, el que más se relacione con el enunciado:', [
-                    '**Inclusión.** el Diseño Universal para el Aprendizaje, con objeto de garantizar una efectiva '
-                    'educación inclusiva',
-                    '**Andalucía.** el conocimiento del patrimonio cultural y natural de Andalucía',
-                    '**Digital.** la integración de las tecnologías de la información y la comunicación desde todas '
-                    'las áreas',
-                ]),
-                ('C', 'Otro arranque del párrafo: «Su importancia se refleja en uno de los principios pedagógicos de la '
-                      'etapa, [el principio]». § Tema 3'),
-                ('C', 'Otro arranque del párrafo: «Esa trascendencia encuentra eco en los principios pedagógicos de la '
-                      'etapa, de forma muy especial en [el principio]». § Tema 15'),
-            ]),
-            ('general', [
-                ('p', 'En tus supuestos:', [
-                    'la realización de proyectos significativos para el alumnado, con el servicio a los abuelos '
-                    '§ Tema 1, letra i)',
-                    'la resolución pacífica de conflictos y los modelos de convivencia basados en la diversidad y el '
-                    'respeto § Tema 2, letra h)',
-                    'la integración de las tecnologías de la información y la comunicación desde todas las áreas, con '
-                    'la inteligencia artificial § Tema 6, letra c)',
-                ]),
+                ('1', 'lo que Fullan (2020) denomina propósito moral, la intención de marcar una diferencia positiva en '
+                      'la vida de las personas. § Tema 2, conclusión; no está en ninguno de tus supuestos, por eso '
+                      'sirve para todos'),
+                ('C', 'la tesis de Cobos (2022), para quien actuar antes de que una dificultad se consolide es más '
+                      'eficaz que corregirla. § Tema 3; si el supuesto pone el foco en el alumnado con NEAE'),
+                ('C', 'la idea de Álvarez-González et al. (2023), para quienes la colaboración con las familias exige '
+                      'comunicación bidireccional y participación real, no solo información. § Tema 3; si participan '
+                      'las familias'),
             ]),
             ('lengua', [
-                ('p', 'En tus supuestos:', [
-                    'la lectura, el primero de todos, con un tiempo diario no inferior a treinta minutos § Temas 14, '
-                    '15, 16 y 18, letra a)',
-                    'el desarrollo de las destrezas orales básicas, «potenciando aspectos clave como el debate y la '
-                    'oratoria» § Tema 17, letra a)',
-                    'el desarrollo sostenible y el medio ambiente, con la reutilización de objetos § Tema 15, letra d)',
-                ]),
+                ('C', 'la tesis de Fontich (2026), para quien la gramática no es un fin en sí misma, sino un '
+                      'instrumento para comunicarse mejor. § Tema 15; si el supuesto trabaja los textos o la '
+                      'reflexión sobre la lengua'),
+                ('p', 'Fabregat et al. (2023), el de la conclusión de tu tema 14, aquí no: ya es tu autor 2 del marco '
+                      'en los cinco supuestos de lengua, con la misma idea.'),
             ]),
         ]),
-        ('hueco', 5, 'El Objetivo de Desarrollo Sostenible, el del 4.2'),
+        ('hueco', 5, 'Otra norma, distinta de la de la introducción'),
         ('bloques', [
             ('todos', [
-                ('1', 'El mismo del 4.2, con su número y su nombre: «…en coherencia con el Objetivo de Desarrollo '
-                      'Sostenible 16, Paz, justicia e instituciones sólidas».'),
+                ('1', 'adecua la educación a la diversidad de necesidades del alumnado y a los cambios de la sociedad, '
+                      'como exige el principio de flexibilidad del artículo 1.e) de la LOE. § Tema 2, conclusión; '
+                      'ninguno de tus supuestos lo usa en la introducción'),
                 ('p', 'Si quieres añadir la proyección, que la libreta mágica da como recomendable, al final del '
                       'párrafo: «Además, la experiencia podrá incorporarse a la programación del ciclo y extenderse a '
                       'otros cursos». Suma unas quince palabras.'),
             ]),
-            ('general', [
-                ('p', 'En tus supuestos: 3, Salud y bienestar (tema 1); 16, Paz, justicia e instituciones sólidas '
-                      '(tema 2); y 5, Igualdad de género (tema 6).'),
-            ]),
             ('lengua', [
-                ('p', 'En tus supuestos: 4, Educación de calidad (temas 14, 16 y 18); 12, Producción y consumo '
-                      'responsables (tema 15); y 10, Reducción de las desigualdades (tema 17).'),
+                ('C', 'hace de la lectura un derecho llave, cuyo reto no es leer más, sino leer mejor, en la línea del '
+                      'Plan de Fomento de la Lectura 2026-2030 (Ministerio de Cultura, 2026). § Tema 15, conclusión; si '
+                      'el supuesto trabaja la lectura (temas 14, 15, 16 y 18)'),
+                ('p', 'Las Instrucciones de 21 de junio de 2023, las de la conclusión de tus temas 14 y 15, aquí no: '
+                      'ya están en tus cinco supuestos de lengua.'),
             ]),
         ]),
         ('plantilla', 'Párrafo 3 · En definitiva: el valor y el cierre en círculo',
@@ -289,8 +280,9 @@ CONCLUSION = {
                 ('C', '«Como [actividad o metáfora de la primera sesión], [actividad central] resume [idea]». '
                       '§ Libreta mágica, «Cierre circular»'),
                 ('C', 'Una frase propia breve. § Libreta mágica: «Solo citas verificadas o frase propia»'),
-                ('p', 'Una frase nueva, como las de tus temas (Rodari, Malala Yousafzai, Ginott), iría contra la regla '
-                      '«sin autores nuevos». Por eso vuelve la de la introducción, y no hay que memorizar otra. '
+                ('p', 'Una frase nueva, como las de tus temas (Rodari, Malala Yousafzai, Ginott), sería otro autor '
+                      'nuevo, además del del párrafo 2. Por eso vuelve la de la introducción, y no hay que memorizar '
+                      'otra. '
                       '§ Libreta mágica; la libreta del año pasado cerraba también la exposición rescatando una cita'),
             ]),
             ('general', [
@@ -323,7 +315,7 @@ CONCLUSION = {
                       '§ Tema 12, si es la frase de tu introducción'),
             ]),
         ]),
-        ('sub', 'Así queda entera: propuesta con tus supuestos 2 y 14, de unas 265 palabras'),
+        ('sub', 'La conclusión entera: propuesta con tus supuestos 2 y 14, de unas 265 palabras'),
         ('bloques', [
             ('general', [
                 ('h', None, 'Tema 2 · «Aquí nadie pierde»'),
@@ -334,13 +326,12 @@ CONCLUSION = {
                       'una ludoteca cooperativa para la paz», en la que el alumnado de quinto diseña juegos de mesa '
                       'para una ludoteca abierta a todo el centro mediante la metodología cooperativa, con medidas que '
                       'garantizan la participación de todo el grupo y una evaluación formativa referida a criterios. '
-                      'Así, el alumnado avanza hacia el Perfil de salida y la escuela, hacia su meta de formar una '
-                      'ciudadanía competente, crítica y comprometida.'),
-                ('p', 'Esta respuesta no es solo una opción didáctica, sino un principio pedagógico de la etapa: la '
-                      'resolución pacífica de conflictos y los modelos de convivencia basados en la diversidad y el '
-                      'respeto. Con ello, la convivencia se convierte en una responsabilidad compartida por todo el '
-                      'centro, en coherencia con el Objetivo de Desarrollo Sostenible 16, Paz, justicia e instituciones '
-                      'sólidas.'),
+                      'De este modo, el alumnado avanza hacia el Perfil de salida y la escuela, hacia su meta de formar '
+                      'una ciudadanía competente, crítica y comprometida.'),
+                ('p', 'Este planteamiento responde a lo que Fullan (2020) denomina propósito moral, la intención de '
+                      'marcar una diferencia positiva en la vida de las personas. A su vez, adecua la educación a la '
+                      'diversidad de necesidades del alumnado y a los cambios de la sociedad, como exige el principio de '
+                      'flexibilidad del artículo 1.e) de la LOE.'),
                 ('p', 'En definitiva, un juego en el que nadie pierde sí acerca a esa meta, porque enseña que se gana o '
                       'se pierde juntos. Cada estudiante que redacta una regla, la ensaya en pareja o la explica a las '
                       'familias aprende a resolver los conflictos en paz. Por eso, la escuela ha de fijar su rumbo en '
@@ -356,13 +347,13 @@ CONCLUSION = {
                       'de aprendizaje «Bécquer para todos: leyendas en lectura fácil», en la que el alumnado de quinto '
                       'adapta cuatro leyendas de Bécquer para una biblioteca digital accesible mediante grupos '
                       'interactivos, con medidas que garantizan la participación de todo el grupo y una evaluación '
-                      'formativa referida a criterios. Así, el alumnado gana una competencia de la que dependen el '
-                      'éxito en todas las áreas, la participación crítica en la sociedad y la igualdad de '
+                      'formativa referida a criterios. De este modo, el alumnado gana una competencia de la que '
+                      'dependen el éxito en todas las áreas, la participación crítica en la sociedad y la igualdad de '
                       'oportunidades.'),
-                ('p', 'Esta respuesta no es solo una opción didáctica, sino un principio pedagógico de la etapa: la '
-                      'lectura, el primero de todos, con un tiempo diario no inferior a treinta minutos. Con ello, su '
-                      'enseñanza se convierte en una responsabilidad compartida por todo el centro, en coherencia con '
-                      'el Objetivo de Desarrollo Sostenible 4, Educación de calidad.'),
+                ('p', 'Este planteamiento responde a lo que Fullan (2020) denomina propósito moral, la intención de '
+                      'marcar una diferencia positiva en la vida de las personas. A su vez, hace de la lectura un '
+                      'derecho llave, cuyo reto no es leer más, sino leer mejor, en la línea del Plan de Fomento de la '
+                      'Lectura 2026-2030 (Ministerio de Cultura, 2026).'),
                 ('p', 'En definitiva, cuando el vestido del lenguaje no le sirve a todo el mundo, la escuela puede '
                       'ajustarlo. Cada estudiante que adapta una leyenda, la lee a un niño o una niña de segundo o le '
                       'pone voz ensancha su mundo y el de los demás. Por eso, la escuela ha de garantizar el derecho de '
@@ -371,10 +362,11 @@ CONCLUSION = {
             ]),
         ]),
         ('tabla', DE_DONDE),
-        ('texto', 'Por qué así: la estructura es la de la conclusión de tus temas; lo obligatorio y lo que no se hace, '
-                  'de la libreta mágica; y el cierre en círculo, del «Este recorrido termina donde empezó» del tema 15 '
-                  'y del «cierre circular» de la libreta mágica. En el párrafo 2 no se repite «artículo 6 del Decreto '
-                  '101/2023», porque tu regla del 4.2.2 dice «El artículo 6, solo aquí».'),
+        ('texto', 'Por qué esta estructura: es la de la conclusión de tus temas, y el párrafo 2, el de tu tema 2, con '
+                  'Fullan (2020) y el artículo 1 de la LOE; lo obligatorio y lo que no se hace, de la libreta mágica; y '
+                  'el cierre en círculo, del «Este recorrido termina donde empezó» del tema 15 y del «cierre circular» '
+                  'de la libreta mágica. La libreta mágica pedía no traer autores nuevos a la conclusión; aquí manda lo '
+                  'que has decidido: un autor de tus temas.'),
         ('texto', 'Tiempo: la libreta mágica reservaba a la conclusión 90 palabras y 4 minutos; al mismo ritmo, unas 265 '
                   'palabras son unos 12 minutos, que hay que sacar del resto de los 135 minutos.'),
     ],

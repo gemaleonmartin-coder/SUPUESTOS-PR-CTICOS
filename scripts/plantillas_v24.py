@@ -36,7 +36,7 @@ import plantillas_v24_c2 as C2  # noqa: E402
 import plantillas_v24_c5 as C5  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24_6.docx')
+SALIDA = os.path.join(RAIZ, 'libreta-magica', 'Plantillas_por_importancia_v24_7.docx')
 FUENTE, TAM = 'Times New Roman', 14
 FUENTE_TITULO, TAM_TITULO = 'Times New Roman', 30          # títulos de cada epígrafe del supuesto
 ANCHO_V, ANCHO_H = 17.0, 25.7          # ancho útil en cm, vertical y horizontal (márgenes de 2 cm)
@@ -410,6 +410,10 @@ class Hoja:
             for j in range(j0, j1):                        # con 'juntar', las filas combinadas van en la misma página
                 for p in t._tbl.tr_lst[j + k0].iter(qn('w:p')):
                     p.get_or_add_pPr().keepNext_val = True
+        if d.get('entera'):                                # con 'entera', toda la tabla en la misma página
+            for tr in t._tbl.tr_lst[:-1]:
+                for p in tr.iter(qn('w:p')):
+                    p.get_or_add_pPr().keepNext_val = True
         return t
 
     # --- piezas de los apartados
@@ -428,12 +432,17 @@ class Hoja:
         run(p, epigrafe, b=True, color=OSCURO)
         self.lista(c, reglas, color=VIÑETA)
 
-    def plantilla(self, etiqueta, texto):
+    def plantilla(self, etiqueta, texto, entera=False):
         c = self.caja_titulada(None, etiqueta.upper() if etiqueta else '', CAJA_FONDO, '7F6000', borde=CAJA_BORDE)
         for k, trozo in enumerate(texto.split('\n\n')):
             p = self.par(c)
             formato(p, antes=2 if k == 0 else 0, despues=3, jc='j')
             escribe(p, trozo)
+        if entera:                                         # el párrafo no se parte entre dos páginas
+            for tr in c._tc.getparent().getparent().tr_lst:
+                tr.get_or_add_trPr().insert_element_before(
+                    _el('w:cantSplit'), 'w:trHeight', 'w:tblHeader', 'w:tblCellSpacing', 'w:jc', 'w:hidden', 'w:ins',
+                    'w:del', 'w:trPrChange')
 
     def hueco(self, n, texto):
         p = self.par()
@@ -491,7 +500,7 @@ class Hoja:
         run(p, 'Plantillas por importancia', b=True, tam=30, color=OSCURO)
         p = self.par()
         formato(p, despues=30, jc='c')
-        run(p, 'Versión 24.6 · 13 de diciembre de 2026', i=True, color='444444')
+        run(p, 'Versión 24.7 · 13 de diciembre de 2026', i=True, color='444444')
         c = self.caja(None, 'FAFAFA', borde='BFBFBF')
         p = self.par(c)
         formato(p, despues=4)
@@ -542,7 +551,7 @@ class Hoja:
         for el in a['cuerpo']:
             tipo = el[0]
             if tipo == 'plantilla':
-                self.plantilla(el[1], el[2])
+                self.plantilla(el[1], el[2], entera=len(el) > 3 and bool(el[3]))
             elif tipo == 'hueco':
                 self.hueco(el[1], el[2])
             elif tipo == 'bloques':
@@ -577,7 +586,7 @@ def construye(paginas=None):
     h.normativa(C1.NORMATIVA)
     for a in APARTADOS:
         h.apartado(a)
-    h.doc.core_properties.title = 'Plantillas por importancia, versión 24.6'
+    h.doc.core_properties.title = 'Plantillas por importancia, versión 24.7'
     h.doc.core_properties.author = ''
     h.doc.save(SALIDA)
 
