@@ -11,7 +11,8 @@ pautas o segmentación de actividades, cada uno con su pauta del DUA 3.0) y, deb
 tipos de NEAE de la normativa, cada uno para varios; las tres medidas generales fijas, los programas en el área del
 supuesto y los programas específicos por ámbitos, en una frase cada uno.
 4.2.5: dos párrafos fijos, la evaluación del alumnado con la calificación, y la de las medidas de atención a la diversidad
-y la práctica docente; los ejemplos de evidencia, técnica e instrumento, por fases, de la UDP 1 de tu programación.
+y la práctica docente; tres ejemplos generales de evidencia, técnica e instrumento por fase, de las doce UDP de tu
+programación, con la metacognición siempre al final.
 Marcas: [n|hueco] con opciones; [hueco] libre; **negrita**; « § » abre la nota gris (tema o fuente).
 """
 
@@ -750,25 +751,50 @@ DIVERSIDAD = {
 }
 
 # ================================================================================================= 4.2.5
-# Un ejemplo por fase, de la UDP 1 de tu programación (ejercicios y tabla de evaluación); la técnica de cada instrumento,
-# la de la figura 27. Como Ana en el manual: la fase, la actividad evaluable, la técnica y el instrumento.
+# Tres ejemplos generales por fase, de las doce UDP de tu programación (sus ejercicios, la tabla de evaluación de cada
+# UDP y lo que va entre paréntesis en la secuencia); la técnica de cada instrumento, la de la figura 27. La
+# metacognición, siempre al final. Como Ana en el manual: la fase, la actividad evaluable, la técnica y el instrumento.
+_F = 'F2F2F2'
 FASES_EVAL = {
     'cab': ['Fase', 'Evidencia: el ejercicio', 'Técnica', 'Instrumento'],
-    'anchos': [3.8, 6.2, 3.6, 3.4],
+    'anchos': [3.8, 6.4, 3.5, 3.3],
     'negrita_col0': True,
-    'entera': True,
     'filas': [
-        ['Motivación y activación', 'el Kahoot de ideas y emociones (ejercicio 1.1) § Evaluación inicial: se repite al '
-                                    'final para comparar',
-         'preguntas e intercambios orales y escritos', 'KPSI'],
-        ['Exploración', 'contar la basura de cada zona (ejercicio 2.5)', 'observación sistemática', 'lista de cotejo'],
-        ['Estructuración', 'convertir aranzadas y fanegas a metros cuadrados y hectáreas (ejercicio 3.2)',
+        ['Motivación y activación', 'lo que ya sabe y siente, en el Kahoot de ideas y emociones § Evaluación inicial: se '
+                                    'repite al final para comparar; ejercicio 1.1 de tus doce UDP; manual: también un '
+                                    'test, señalar el intruso o frases con errores conceptuales típicos',
+         'preguntas e intercambios orales y escritos', 'KPSI o Q-sort'],
+        ['', 'el debate o las entrevistas por parejas del inicio § UDP 2 y 3', 'observación sistemática',
+         'escala de valoración'],
+        ['', 'la primera tarea, guiada por la base de orientación § UDP 3, 5, 7 y 11', 'observación sistemática',
+         'escala de valoración o lista de cotejo'],
+        ['Exploración', 'las preguntas que prepara y la entrevista a la persona invitada o en la salida § UDP 2 y 3',
          'observación sistemática', 'escala de valoración'],
-        ['Aplicación', 'la lectura de su poema, que se coevalúa (ejercicio 4.3)', 'coevaluación', 'lista de cotejo'],
-        ['Conclusión y difusión', 'la guía con QR, producto de la misión (ejercicio 6.1) § Evidencia final: la que se '
-                                  'califica (hueco 3)',
+        ['', 'el experimento o la medición, con sus conjeturas § UDP 9 y 12', 'observación sistemática',
+         'escala de valoración'],
+        ['', 'lo que ha aprendido en la sesión, al cerrarla § En once de tus doce UDP; manual (Loreto)',
+         'preguntas e intercambios orales y escritos', 'ticket de salida'],
+        ['Estructuración', 'el borrador del producto, revisado entre iguales § En once de tus doce UDP', 'coevaluación',
+         'rúbrica de un solo punto con «te regalo, te pido prestado»'],
+        ['', 'la resolución de problemas, con varias estrategias § UDP 3, 8 y 12', 'observación sistemática',
+         'escala de valoración'],
+        ['', 'los gráficos o los porcentajes con los datos recogidos § UDP 6 y 7', 'observación sistemática',
+         'escala de valoración'],
+        ['Aplicación', 'el texto o la grabación del producto § UDP 2, 4, 5 y 6', 'análisis de producciones', 'rúbrica'],
+        ['', 'los carteles o el ensayo, que revisan los compañeros § UDP 3, 4, 6 y 12', 'coevaluación',
+         'lista de cotejo'],
+        ['', 'la prueba de lo creado con casos reales o con otra clase § UDP 7 y 11', 'observación sistemática',
+         'escala de valoración'],
+        ['Conclusión y difusión', 'el producto final § Evidencia final: la que se califica (hueco 3); UDP 1, 4, 5 y 10',
          'análisis de producciones', 'rúbrica analítica de Séneca'],
+        ['', 'la presentación o la difusión ante el público § UDP 1, 2 y 10; manual (Ana): «Se coevalúan las '
+             'exposiciones (checklist)»', 'observación sistemática', 'lista de cotejo'],
+        ['', 'lo que ha aprendido y cómo, en el grimorio § Siempre al final, en tus doce UDP, con el mural de las '
+             'emociones y el mismo KPSI del inicio', 'autoevaluación', 'escalera de la metacognición'],
     ],
+    'fondos': [None] * 3 + [_F] * 3 + [None] * 3 + [_F] * 3 + [None] * 3,
+    'combinar': [(0, 2, 0), (3, 5, 0), (6, 8, 0), (9, 11, 0), (12, 14, 0)],
+    'juntar': True,
 }
 
 EVALUACION = {
@@ -799,8 +825,8 @@ EVALUACION = {
                       'criterios de 4.2.1 y 4.2.5?»'),
             ]),
         ]),
-        ('hueco', 2, 'El ejemplo, de tu secuencia: evidencia, técnica e instrumento según la fase § Uno por fase, de tu '
-                     'UDP 1; cambia el ejercicio por el de tu supuesto'),
+        ('hueco', 2, 'El ejemplo, de tu secuencia: evidencia, técnica e instrumento según la fase § Tres por fase, de '
+                     'tus doce UDP; elige el que encaje con tu supuesto'),
         ('tabla', FASES_EVAL),
         ('hueco', 3, 'La evidencia final, que se califica'),
         ('bloques', [
@@ -833,8 +859,8 @@ EVALUACION = {
         ]),
         ('texto', 'Las definiciones de técnica, instrumento y evidencia son las de tu programación (7.1.2), enlazadas '
                   'con «que es». La tabla del hueco 2 sigue la idea de Ana en el manual: en qué fase se evalúa cada '
-                  'criterio, con la actividad evaluable, la técnica y el instrumento; los ejercicios y los instrumentos '
-                  'son los de tu UDP 1, y la técnica de cada instrumento, la de tu figura 27. En el segundo párrafo, '
+                  'criterio, con la actividad evaluable, la técnica y el instrumento; las evidencias resumen las de tus '
+                  'doce UDP, y la técnica de cada instrumento es la de tu figura 27. En el segundo párrafo, '
                   '«escala de observación» es el nombre de la Orden (artículo 10.4); tu programación la llama «escala '
                   'de valoración».'),
     ],
